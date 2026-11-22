@@ -1,8 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-21T07:30:00+00:00",
-  "count": 232,
+  "generated_at": "2026-11-22T07:30:06+00:00",
+  "count": 233,
   "papers": [
+    {
+      "id": "SRC_ARXIV_2611-23323_0f8b9320c371",
+      "title": "HydroMind: A Checkable Agent for Autonomous Hydrological Research",
+      "type": "preprint",
+      "included_on": "2026-11-22",
+      "date": "2026-11-15",
+      "authors": [
+        "Zheng Fang",
+        "Yiqun Sun",
+        "Simin Qu",
+        "Shijie Jiang"
+      ],
+      "authors_total": 4,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2611.23323v1",
+      "doi": null,
+      "summary": {
+        "en": "A preprint evaluates HydroMind as a checkable agent for autonomous hydrological model-development research, comparing harnesses that affect model execution, research design, claim validity, and reproducibility.",
+        "zh": "一篇预印本评估了 HydroMind 作为一种可核查代理，用于自主水文模型开发研究，并比较了会影响模型执行、研究设计、论断有效性和可复现性的工具框架。"
+      },
+      "details": {
+        "en": "The study gives the same agent only data and asks it to investigate four open questions in hydrological model development under three harnesses. It measures unsupported claims and the availability of statistical evidence that allows readers to check the claims, finding improved validity and checkability with HydroMind tools and procedures.",
+        "zh": "该研究仅向同一个代理提供数据，并要求其在三种工具框架下调查水文模型开发中的四个开放性问题。研究衡量了无支持论断的数量以及使读者能够核查这些论断的统计证据的可获得性，发现使用 HydroMind 工具和流程后，有效性和可核查性得到提升。"
+      },
+      "limitations": {
+        "en": "The study used only one language model and four research questions, all involving hydrological model development, limiting the assessment of whether its findings generalize across models and other areas of hydrology.",
+        "zh": "该研究仅使用了一个语言模型和四个研究问题，且问题均涉及水文模型开发，因此其发现能否推广到其他模型和水文学领域尚未得到充分评估。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "benchmarks"
+      ],
+      "updated_at": "2026-11-22T07:30:06+00:00"
+    },
     {
       "id": "SRC_DOI_10-3390-atmos17111143_7044502e887c",
       "title": "Rainfall, Exposure and Reporting: What Controls the Spatial Pattern of Flash Floods in Saudi Arabia?",
