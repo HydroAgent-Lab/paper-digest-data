@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22T07:30:06+00:00",
+  "generated_at": "2026-11-23T07:30:04+00:00",
   "count": 233,
   "papers": [
     {
@@ -8228,14 +8228,21 @@
     }
   ],
   "highlights": {
-    "week_start": "2026-11-16",
-    "updated_at": "2026-11-16T11:42:03+00:00",
+    "week_start": "2026-11-23",
+    "updated_at": "2026-11-23T07:10:10+00:00",
     "papers": [
+      {
+        "id": "SRC_ARXIV_2611-23323_0f8b9320c371",
+        "why_it_matters": {
+          "en": "HydroMind tests how an LLM agent’s tools and research procedure affect the reliability and checkability of hydrological-modeling claims. Across four open questions, adding fixed model execution and a recorded research design reduced unsupported claims from 30% to 5% and increased the share with reported statistical tests, confidence intervals, or decision rules from 48% to 83%.",
+          "zh": "HydroMind检验了LLM智能体的工具和研究流程如何影响水文建模结论的可靠性与可核查性。在四个开放问题上，加入固定模型执行机制和研究设计记录后，不成立的论断比例从30%降至5%；报告统计检验、置信区间或决策规则的论断比例则从48%升至83%。"
+        }
+      },
       {
         "id": "SRC_DOI_10-1021-acs-est-6c09725_2776fb045c27",
         "why_it_matters": {
-          "en": "This work addresses a concrete water-treatment need: predicting pollutant transformation products for chemical-fate assessment and HRMS follow-up. TP-Agent combines an LLM with training-only analog retrieval and executable atom/bond edits, achieving 78.8% strict Top-5 accuracy on 231 standardized-parent-disjoint reactions. Its inspectable structural records make candidate generation easier to audit, although the reported gain over RAG was not statistically significant and the system had higher estimated latency and cost.",
-          "zh": "该研究针对水处理中的具体需求：预测污染物转化产物，以评估其化学归趋并支持高分辨质谱分析。TP-Agent 将大语言模型、仅使用训练数据的类比检索以及可执行的原子/化学键编辑结合起来，在231个标准化且母体分离的反应上取得78.8%的严格 Top-5 准确率。其可检查的结构记录提高了候选生成的可审计性；但相较 RAG 的提升未达到统计显著，且估计延迟和成本更高。"
+          "en": "TP-Agent applies an LLM to a concrete water-treatment task: ranking transformation products of organic micropollutants for HRMS follow-up. On 231 parent-disjoint reactions, it reached 78.8% strict Top-5 accuracy versus 65.8% for a bare LLM and 76.2% for standalone RAG; executable atom/bond edits also produced inspectable structural records for 92.7% of 1,095 candidates. The abstract reports that retrieval supplied most of the accuracy gain, while the improvement over RAG was not statistically significant.",
+          "zh": "TP-Agent将LLM用于具体的水处理任务：为有机微污染物的HRMS后续分析排序其转化产物。在231个母体化合物不重叠的反应上，其严格Top-5准确率为78.8%，高于裸LLM的65.8%和独立RAG的76.2%；可执行的原子/键编辑还为1,095个候选物中的92.7%生成了可检查的结构记录。摘要指出，准确率提升主要来自检索，而相较RAG的改进在统计上并不显著。"
         }
       }
     ]
