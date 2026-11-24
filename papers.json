@@ -1,8 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T07:30:04+00:00",
-  "count": 233,
+  "generated_at": "2026-11-24T07:30:27+00:00",
+  "count": 234,
   "papers": [
+    {
+      "id": "SRC_ARXIV_2611-28755_b927dad4ca37",
+      "title": "Who Speaks for the Water? Simulating Discursive Closure and Power Asymmetries in Hydrosocial Governance",
+      "type": "preprint",
+      "included_on": "2026-11-24",
+      "date": "2026-11-21",
+      "authors": [
+        "Mario Lillo-Saavedra",
+        "Marcela Salgado-Vargas",
+        "Ángel García-Pedrero",
+        "Diego Rivera"
+      ],
+      "authors_total": 5,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2611.28755v1",
+      "doi": null,
+      "summary": {
+        "en": "A preprint presents an LLM-enhanced hydrosocial agent-based model for simulating deliberation and power asymmetries around a contested reservoir proposal in Chile.",
+        "zh": "一篇预印本提出了一个经LLM增强的水社会主体建模模型，用于模拟围绕智利一项存在争议的水库提案展开的审议和权力不对称。"
+      },
+      "details": {
+        "en": "The study uses interview, survey, and documentary data from the Longaví River sub-basin to simulate water-governance deliberation. LLM-enabled agents produce and adapt arguments shaped by institutional roles, interaction histories, and territorial context, with reported findings on opinion convergence, institutional distrust, and peer influence.",
+        "zh": "该研究使用来自Longaví River子流域的访谈、调查和文献数据，模拟水治理审议。LLM-enabled agents生成并调整受制度角色、互动历史和地域背景影响的论点，并报告了关于意见趋同、制度不信任和同伴影响的研究结果。"
+      },
+      "limitations": {
+        "en": "The study is limited by possible LLM bias toward opposition arguments, constant water-supply conditions, reliance on a single LLM, an incomplete representation of communication channels, and context-specific results whose transferability requires adaptation.",
+        "zh": "本研究的局限包括大型语言模型可能偏向反对性论据、供水条件保持不变、依赖单一大型语言模型、对传播渠道的表征不完整，以及研究结果具有情境特异性、其可迁移性需要经过适应调整。"
+      },
+      "domains": [
+        "water_resources_reservoirs"
+      ],
+      "methods": [
+        "multi_agent"
+      ],
+      "updated_at": "2026-11-24T07:30:27+00:00"
+    },
     {
       "id": "SRC_ARXIV_2611-23323_0f8b9320c371",
       "title": "HydroMind: A Checkable Agent for Autonomous Hydrological Research",
