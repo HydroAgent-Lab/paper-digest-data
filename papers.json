@@ -1,8 +1,108 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-24T07:30:27+00:00",
-  "count": 234,
+  "generated_at": "2026-11-25T07:30:27+00:00",
+  "count": 237,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
+      "title": "TP-Agent: An Auditable LLM Agent for Predicting Pollutant Transformation Products in Oxidative Water Treatment",
+      "type": "published",
+      "included_on": "2026-11-25",
+      "date": null,
+      "authors": [],
+      "authors_total": 0,
+      "venue": null,
+      "url": "https://doi.org/10.1021/acs.est.6c09725.s002",
+      "doi": "10.1021/acs.est.6c09725.s002",
+      "summary": {
+        "en": "An auditable LLM agent is presented for predicting pollutant transformation products during oxidative water treatment.",
+        "zh": "介绍了一种可审计的LLM智能体，用于预测氧化水处理过程中的污染物转化产物。"
+      },
+      "details": {
+        "en": "The supplied metadata identifies a paper focused on using an auditable LLM agent to predict pollutant transformation products in oxidative water treatment.",
+        "zh": "所提供的元数据表明，该论文重点研究使用可审计的LLM智能体预测氧化水处理中的污染物转化产物。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-11-25T07:30:27+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-1021-acs-est-6c09725-s001_5684116294f4",
+      "title": "TP-Agent: An Auditable LLM Agent for Predicting Pollutant Transformation Products in Oxidative Water Treatment",
+      "type": "published",
+      "included_on": "2026-11-25",
+      "date": null,
+      "authors": [],
+      "authors_total": 0,
+      "venue": null,
+      "url": "https://doi.org/10.1021/acs.est.6c09725.s001",
+      "doi": "10.1021/acs.est.6c09725.s001",
+      "summary": {
+        "en": "An auditable LLM agent is presented for predicting pollutant transformation products in oxidative water treatment.",
+        "zh": "介绍了一种可审计的 LLM 智能体，用于预测氧化水处理中的污染物转化产物。"
+      },
+      "details": {
+        "en": "The supplied metadata identifies a paper focused on pollutant transformation-product prediction within oxidative water treatment using an auditable LLM agent.",
+        "zh": "所提供的元数据表明，该论文重点研究使用可审计的 LLM 智能体预测氧化水处理中的污染物转化产物。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-11-25T07:30:27+00:00"
+    },
+    {
+      "id": "SRC_ARXIV_2611-32046_1f7e1c213bb6",
+      "title": "From Rule-based to Agentic: LLM Agent based Real-time Control of Urban Drainage Systems for Flooding and Sewer Overflow Mitigation",
+      "type": "preprint",
+      "included_on": "2026-11-25",
+      "date": "2026-11-24",
+      "authors": [
+        "Wenchong Tian",
+        "Shixun Li",
+        "Ruozhou Lin",
+        "Peng Ye"
+      ],
+      "authors_total": 11,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2611.32046v1",
+      "doi": null,
+      "summary": {
+        "en": "An agentic LLM framework assimilates multi-source meteorological warnings and engineering expertise to control urban drainage systems and reduce flooding and sewer overflows.",
+        "zh": "一个智能体式 LLM 框架融合多源气象预警和工程专业知识，以控制城市排水系统并减少内涝和溢流。"
+      },
+      "details": {
+        "en": "The preprint introduces AgenticAI-Control, a two-agent LLM framework for real-time control of urban drainage systems. It retrieves meteorological early warnings, fuses them with domain engineering knowledge, and generates control strategies, with simulation validation over 10 rainfall events in a combined sewer catchment in eastern China.",
+        "zh": "该预印本介绍了 AgenticAI-Control，这是一种用于城市排水系统实时控制的双智能体 LLM 框架。该框架检索气象预警，将其与领域工程知识融合，并生成控制策略；同时在中国东部一个合流制排水集水区的10场降雨事件中进行了模拟验证。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "urban_water",
+        "floods"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "multi_agent"
+      ],
+      "updated_at": "2026-11-25T07:30:27+00:00"
+    },
     {
       "id": "SRC_ARXIV_2611-28755_b927dad4ca37",
       "title": "Who Speaks for the Water? Simulating Discursive Closure and Power Asymmetries in Hydrosocial Governance",
@@ -3379,8 +3479,8 @@
         "zh": "LLM根据情境信息做出水库放流和供水分配决策。其行为和性能与历史运行结果、神经网络回归器和动态规划进行基准比较，并分析了思维链输出、敏感性和决策依据。"
       },
       "limitations": {
-        "en": null,
-        "zh": null
+        "en": "The study is limited by its single-reservoir, stateless setup; stochastic and prompt-sensitive outputs; uncharacterized failure modes; uncertain faithfulness of explanations to underlying computations; and substantial, model-dependent computational cost.",
+        "zh": "该研究的局限包括仅采用单水库、无状态的设置，输出具有随机性且对提示词敏感，失败模式尚未得到刻画，解释是否忠实反映底层计算仍不确定，以及计算成本高且取决于模型。"
       },
       "domains": [
         "water_resources_reservoirs"
@@ -3389,7 +3489,7 @@
         "agents_tool_use",
         "prompting"
       ],
-      "updated_at": "2026-11-19T07:48:03+00:00"
+      "updated_at": "2026-11-25T07:30:27+00:00"
     },
     {
       "id": "SRC_DOI_10-1016-j-jhydrol-2026-136358_cca93af01cb2",
@@ -4165,8 +4265,8 @@
         "zh": "HydroSuite-AI 是一款由 LLM 增强的 Web 应用，旨在减轻水文分析中的编码和文档负担。它集成了三个开源水文学库，生成代码片段，提供执行环境，并回答有关所支持工具的事实性问题，使用户能够从自然语言请求转向可执行分析。案例研究和用户反馈为其在水文研究和教育中的应用提供了初步证据。"
       },
       "limitations": {
-        "en": null,
-        "zh": null
+        "en": "The study states that HydroSuite-AI is limited by its dependence on the scope, accuracy, and currency of its training documentation, restricted support for tools outside the focus libraries, potentially suboptimal embedding and assistant-API configurations, and reduced accuracy when handling complex integrations and queries.",
+        "zh": "该研究指出，HydroSuite-AI受到训练文档的范围、准确性和时效性的限制，对目标库之外工具的支持有限，嵌入设置和助手API配置可能并非最优，并且在处理复杂集成和查询时准确性较低。"
       },
       "domains": [
         "catchment_hydrology"
@@ -4174,7 +4274,7 @@
       "methods": [
         "agents_tool_use"
       ],
-      "updated_at": "2026-11-19T07:48:03+00:00"
+      "updated_at": "2026-11-25T07:30:27+00:00"
     },
     {
       "id": "SRC_URL_https-hdl-handle-net-10217-244562_d4ab1f4f8de5",
@@ -5883,8 +5983,8 @@
         "zh": "这项已发表的研究开发了一套水质对话代理，用于三个相关任务：解释氮污染、回答有关当地水质状况的问题，以及提出可执行的节水计划。ChatGPT 与领域数据相结合，使用户能够获得当前且具有具体情境的回答，而不是通用的模型输出。作者报告称总体评估准确率超过 89%，将该系统定位为社区和水资源利益相关者的信息与规划辅助工具。"
       },
       "limitations": {
-        "en": null,
-        "zh": null
+        "en": "The study explicitly notes that the BlueGAP agents have limited domain expertise, depend on the quality and currency of their underlying data, and have limited emotional intelligence for handling emotionally charged or sensitive queries.",
+        "zh": "该研究明确指出，BlueGAP智能体的领域专业知识有限，依赖底层数据的质量和时效性，并且在处理带有情绪或敏感的查询时情感智能有限。"
       },
       "domains": [
         "water_quality_ecology"
@@ -5892,7 +5992,7 @@
       "methods": [
         "agents_tool_use"
       ],
-      "updated_at": "2026-11-20T07:30:03+00:00"
+      "updated_at": "2026-11-25T07:30:27+00:00"
     },
     {
       "id": "SRC_DOI_10-1109-iceiom65271-2025-11239974_8319616d3a21",
