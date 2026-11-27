@@ -1,8 +1,76 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T07:30:27+00:00",
-  "count": 237,
+  "generated_at": "2026-11-27T07:30:16+00:00",
+  "count": 239,
   "papers": [
+    {
+      "id": "SRC_DOI_10-3390-environments13120644_435a9f2a725d",
+      "title": "Towards Automated Soil and Groundwater Risk Assessment: Integrating Large Language Models with Environmental Site Documentation and a Risk Calculation Framework",
+      "type": "published",
+      "included_on": "2026-11-27",
+      "date": "2026-11-25",
+      "authors": [
+        "Raimonds Kasparinskis",
+        "Zigmārs Rendenieks",
+        "Dagnija Āboltiņa",
+        "Inga Meirane"
+      ],
+      "authors_total": 4,
+      "venue": "Environments",
+      "url": "https://doi.org/10.3390/environments13120644",
+      "doi": "10.3390/environments13120644",
+      "summary": {
+        "en": "The paper develops and pilots PE-RISK, a framework that uses LLM-assisted extraction of environmental site documentation and rule-informed reasoning for soil and groundwater risk assessment.",
+        "zh": "该论文开发并试点应用 PE-RISK，这是一种利用 LLM 辅助提取环境场地文档并结合规则进行推理，以开展土壤和地下水风险评估的框架。"
+      },
+      "details": {
+        "en": "The framework processes qualitative site reports, extracts soil and groundwater analyses from scanned PDFs using two LLMs, and evaluates calculated risk classifications against expert assessments across pilot sites.",
+        "zh": "该框架处理定性场地报告，使用两个 LLM 从扫描 PDF 中提取土壤和地下水分析结果，并在试点场地中将计算得到的风险分类与专家评估进行比较。"
+      },
+      "limitations": {
+        "en": "The study is limited by imperfect LLM extraction accuracy, subjective expert-defined weighting, potentially poor and incomplete historical documentation, lack of independent field-based validation, limited transferability beyond Latvia, and OPS dependence on the number of pollutants identified and analytical coverage.",
+        "zh": "该研究的局限性包括大语言模型信息提取准确性不高、专家设定权重具有主观性、历史文档可能存在质量和完整性不足、缺乏独立的现场验证、方法在拉脱维亚以外地区的可迁移性有限，以及总体污染评分依赖于识别出的污染物数量和分析覆盖范围。"
+      },
+      "domains": [
+        "groundwater",
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "multimodal",
+        "benchmarks"
+      ],
+      "updated_at": "2026-11-27T07:30:16+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-1016-j-envsoft-2026-107253_536f127ad34f",
+      "title": "An LLM-assisted framework for short-term reservoir release scheduling using data-driven and rule-based alternatives",
+      "type": "published",
+      "included_on": "2026-11-27",
+      "date": "2026-11-01",
+      "authors": [
+        "Ming Fan",
+        "Lujun Zhang",
+        "Xiaodong Chen",
+        "Dan Lu"
+      ],
+      "authors_total": 4,
+      "venue": "Environmental Modelling & Software",
+      "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
+      "doi": "10.1016/j.envsoft.2026.107253",
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-11-27T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
       "title": "TP-Agent: An Auditable LLM Agent for Predicting Pollutant Transformation Products in Oxidative Water Treatment",
