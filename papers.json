@@ -1,8 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T07:30:16+00:00",
-  "count": 239,
+  "generated_at": "2026-11-28T07:30:27+00:00",
+  "count": 240,
   "papers": [
+    {
+      "id": "SRC_DOI_10-5281-zenodo-24616163_87e70bf0e8c4",
+      "title": "Noah-MP-bench: Are AI-Generated Land Surface Model Changes Physically Consistent?",
+      "type": "preprint",
+      "included_on": "2026-11-28",
+      "date": "2026-11-28",
+      "authors": [
+        "Wu, Koutian"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/24616163",
+      "doi": "10.5281/zenodo.24616163",
+      "summary": {
+        "en": "A benchmark evaluates whether an AI coding agent can make physically consistent changes to the Noah-MP land surface model, including snow, runoff, and water-conservation behavior.",
+        "zh": "一项基准测试评估 AI 编程代理能否对 Noah-MP 陆面模型进行物理一致的修改，包括积雪、径流和水分守恒行为。"
+      },
+      "details": {
+        "en": "The preprint introduces Noah-MP-bench, which asks an AI system to modify Noah-MP code from written physical objectives and evaluates the resulting routines with controlled numerical tests of response magnitude, timing, conservation, and state dependence. Codex passed 14 of 17 scored attempts across six tasks, with failures concentrated in basal snow drainage; the benchmark also documents failures involving water pathways and conservation.",
+        "zh": "该预印本介绍了 Noah-MP-bench：它要求 AI 系统根据书面物理目标修改 Noah-MP 代码，并通过受控数值测试评估所得例程的响应幅度、时序、守恒性和状态依赖性。在六项任务中，Codex 在 17 次计分尝试中通过了 14 次，失败主要集中在积雪底部排水方面；该基准测试还记录了涉及水分路径和守恒性的失败。"
+      },
+      "limitations": {
+        "en": "The study is limited to one model, seven tasks, and small, non-comparable samples, while its short, idealized process tests leave some model branches and errors unexamined and two criteria depend on agreement with the developer’s change.",
+        "zh": "该研究仅涵盖一个模型、七项任务和规模有限且不可直接比较的样本，其短期理想化过程测试未覆盖部分模型分支并可能遗漏某些错误，且其中两项标准依赖于与开发者修改结果的一致性。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "benchmarks",
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-11-28T07:30:27+00:00"
+    },
     {
       "id": "SRC_DOI_10-3390-environments13120644_435a9f2a725d",
       "title": "Towards Automated Soil and Groundwater Risk Assessment: Integrating Large Language Models with Environmental Site Documentation and a Risk Calculation Framework",
