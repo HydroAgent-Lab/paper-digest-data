@@ -1,8 +1,46 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T07:30:27+00:00",
-  "count": 240,
+  "generated_at": "2026-11-30T07:30:16+00:00",
+  "count": 241,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1080-15481603-2026-2733791_ad63bf0238af",
+      "title": "FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness",
+      "type": "published",
+      "included_on": "2026-11-30",
+      "date": "2026-11-28",
+      "authors": [
+        "Yunlei Men",
+        "Xiaoling He",
+        "Wiam Osman Hassan Mohamed",
+        "Xiaoli Liu"
+      ],
+      "authors_total": 6,
+      "venue": "GIScience & Remote Sensing",
+      "url": "https://doi.org/10.1080/15481603.2026.2733791",
+      "doi": "10.1080/15481603.2026.2733791",
+      "summary": {
+        "en": "The paper proposes FloodClaw-ST, an LLM-based test-time reasoning framework for sequential flood preparedness and next-event prediction.",
+        "zh": "该论文提出了 FloodClaw-ST，一种基于 LLM 的测试时推理框架，用于连续洪水防备和下一事件预测。"
+      },
+      "details": {
+        "en": "It induces a reusable flood logic prior from historical events, updates it during local event replay using evaluator feedback, and evaluates prediction and reasoning performance on flood trajectories, including cross-regional and cross-lingual settings.",
+        "zh": "该框架从历史事件中诱导出可复用的洪水逻辑先验，在使用评估器反馈进行本地事件重演期间对其进行更新，并在洪水轨迹上评估预测和推理性能，包括跨区域和跨语言设置。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "floods",
+        "urban_water"
+      ],
+      "methods": [
+        "prompting",
+        "benchmarks"
+      ],
+      "updated_at": "2026-11-30T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-24616163_87e70bf0e8c4",
       "title": "Noah-MP-bench: Are AI-Generated Land Surface Model Changes Physically Consistent?",
@@ -10,19 +48,20 @@
       "included_on": "2026-11-28",
       "date": "2026-11-28",
       "authors": [
+        "Koutian WU",
         "Wu, Koutian"
       ],
-      "authors_total": 1,
-      "venue": null,
-      "url": "https://zenodo.org/records/24616163",
-      "doi": "10.5281/zenodo.24616163",
+      "authors_total": 2,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.24616162",
+      "doi": "10.5281/zenodo.24616162",
       "summary": {
-        "en": "A benchmark evaluates whether an AI coding agent can make physically consistent changes to the Noah-MP land surface model, including snow, runoff, and water-conservation behavior.",
-        "zh": "一项基准测试评估 AI 编程代理能否对 Noah-MP 陆面模型进行物理一致的修改，包括积雪、径流和水分守恒行为。"
+        "en": "A benchmark evaluates whether an AI coding agent can make physically consistent changes to the Noah-MP land surface model.",
+        "zh": "一项基准测试评估 AI 编程代理能否对 Noah-MP 陆面模型进行物理一致的修改。"
       },
       "details": {
-        "en": "The preprint introduces Noah-MP-bench, which asks an AI system to modify Noah-MP code from written physical objectives and evaluates the resulting routines with controlled numerical tests of response magnitude, timing, conservation, and state dependence. Codex passed 14 of 17 scored attempts across six tasks, with failures concentrated in basal snow drainage; the benchmark also documents failures involving water pathways and conservation.",
-        "zh": "该预印本介绍了 Noah-MP-bench：它要求 AI 系统根据书面物理目标修改 Noah-MP 代码，并通过受控数值测试评估所得例程的响应幅度、时序、守恒性和状态依赖性。在六项任务中，Codex 在 17 次计分尝试中通过了 14 次，失败主要集中在积雪底部排水方面；该基准测试还记录了涉及水分路径和守恒性的失败。"
+        "en": "The preprint introduces Noah-MP-bench, which converts documented developer changes into coding tasks based on written physical objectives. Generated model changes are evaluated through controlled numerical experiments checking process response, timing, conservation, and dependence on physical state. Codex passed 14 of 17 scored attempts across six tasks, with failures concentrated on basal snow drainage.",
+        "zh": "该预印本介绍了 Noah-MP-bench，它根据书面物理目标，将有文档记录的开发者修改转换为编码任务。生成的模型修改通过受控数值实验进行评估，检查过程响应、时序、守恒性以及对物理状态的依赖性。在六项任务中，Codex 在 17 次计分尝试中通过了 14 次，失败主要集中在积雪底部排水方面。"
       },
       "limitations": {
         "en": "The study is limited to one model, seven tasks, and small, non-comparable samples, while its short, idealized process tests leave some model branches and errors unexamined and two criteria depend on agreement with the developer’s change.",
@@ -35,7 +74,7 @@
         "benchmarks",
         "agents_tool_use"
       ],
-      "updated_at": "2026-11-28T07:30:27+00:00"
+      "updated_at": "2026-11-30T07:30:16+00:00"
     },
     {
       "id": "SRC_DOI_10-3390-environments13120644_435a9f2a725d",
@@ -8466,21 +8505,28 @@
     }
   ],
   "highlights": {
-    "week_start": "2026-11-23",
-    "updated_at": "2026-11-23T07:10:10+00:00",
+    "week_start": "2026-11-30",
+    "updated_at": "2026-11-30T07:10:06+00:00",
     "papers": [
       {
         "id": "SRC_ARXIV_2611-23323_0f8b9320c371",
         "why_it_matters": {
-          "en": "HydroMind tests how an LLM agent’s tools and research procedure affect the reliability and checkability of hydrological-modeling claims. Across four open questions, adding fixed model execution and a recorded research design reduced unsupported claims from 30% to 5% and increased the share with reported statistical tests, confidence intervals, or decision rules from 48% to 83%.",
-          "zh": "HydroMind检验了LLM智能体的工具和研究流程如何影响水文建模结论的可靠性与可核查性。在四个开放问题上，加入固定模型执行机制和研究设计记录后，不成立的论断比例从30%降至5%；报告统计检验、置信区间或决策规则的论断比例则从48%升至83%。"
+          "en": "HydroMind shows that an LLM agent’s research claims in hydrological modeling became substantially more checkable when the harness enforced fixed model execution and research-record procedures: unsupported claims fell from 30% to 5%, while claims with statistical support rose from 48% to 83%. This is a concrete advance for auditable, autonomous hydrological research.",
+          "zh": "HydroMind 表明，在水文建模中，通过工具框架强制固定模型执行并记录研究过程，LLM 智能体的研究结论可核查性显著提高：不成立的结论从 30% 降至 5%，包含统计支持的结论从 48% 升至 83%。这为可审计的自主水文研究提供了具体进展。"
+        }
+      },
+      {
+        "id": "SRC_ARXIV_2611-32046_1f7e1c213bb6",
+        "why_it_matters": {
+          "en": "AgenticAI-Control directly targets urban flood and sewer-overflow mitigation by combining LLM agents with multi-source meteorological warnings and engineering expertise. In simulations of 10 real-world rainfall events in an eastern China combined-sewer catchment, it reduced aggregated flood and overflow volumes by 69.1–90.6% versus rule-based control, demonstrating a substantial water-management application of LLM agents.",
+          "zh": "AgenticAI-Control 直接面向城市内涝和溢流控制，将 LLM 智能体、多源气象预警与工程知识结合起来。在中国东部某合流制排水流域的 10 场真实降雨事件模拟中，相比基于规则的控制，洪水和溢流总量减少了 69.1%–90.6%，展示了 LLM 智能体在水务管理中的显著应用价值。"
         }
       },
       {
         "id": "SRC_DOI_10-1021-acs-est-6c09725_2776fb045c27",
         "why_it_matters": {
-          "en": "TP-Agent applies an LLM to a concrete water-treatment task: ranking transformation products of organic micropollutants for HRMS follow-up. On 231 parent-disjoint reactions, it reached 78.8% strict Top-5 accuracy versus 65.8% for a bare LLM and 76.2% for standalone RAG; executable atom/bond edits also produced inspectable structural records for 92.7% of 1,095 candidates. The abstract reports that retrieval supplied most of the accuracy gain, while the improvement over RAG was not statistically significant.",
-          "zh": "TP-Agent将LLM用于具体的水处理任务：为有机微污染物的HRMS后续分析排序其转化产物。在231个母体化合物不重叠的反应上，其严格Top-5准确率为78.8%，高于裸LLM的65.8%和独立RAG的76.2%；可执行的原子/键编辑还为1,095个候选物中的92.7%生成了可检查的结构记录。摘要指出，准确率提升主要来自检索，而相较RAG的改进在统计上并不显著。"
+          "en": "TP-Agent advances prediction of pollutant transformation products in oxidative water treatment by combining an LLM with retrieval and executable structural edits. On 231 parent-disjoint reactions, it achieved 78.8% strict Top-5 accuracy versus 65.8% for a bare LLM, while 92.7% of 1,095 candidates had inspectable structural records for HRMS follow-up.",
+          "zh": "TP-Agent 通过结合 LLM、检索和可执行的结构编辑，推进了氧化水处理过程中污染物转化产物的预测。在 231 个母体分离反应上，其严格 Top-5 准确率达到 78.8%，高于基础 LLM 的 65.8%；同时，1,095 个候选物中有 92.7% 具备可检查的结构记录，可支持后续高分辨质谱分析。"
         }
       }
     ]
