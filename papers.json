@@ -1,8 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T07:30:16+00:00",
-  "count": 241,
+  "generated_at": "2026-12-01T07:30:15+00:00",
+  "count": 242,
   "papers": [
+    {
+      "id": "SRC_DOI_10-5281-zenodo-24465633_721d91b9466c",
+      "title": "Comparative Water Footprint of Human Knowledge Workers and Large Language Models: A Cross-Scale Temporal Forecasting Study (2020–2050)",
+      "type": "published",
+      "included_on": "2026-12-01",
+      "date": "2026-12-01",
+      "authors": [
+        "Beştaş, Mansur"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/24465633",
+      "doi": "10.5281/zenodo.24465633",
+      "summary": {
+        "en": "A quantitative cross-scale study compares the water footprint of LLMs with that of human knowledge workers and examines geographic and seasonal water-stress implications of AI infrastructure.",
+        "zh": "一项定量跨尺度研究比较了 LLM 与人类知识工作者的水足迹，并考察了 AI 基础设施在地理和季节性水资源压力方面的影响。"
+      },
+      "details": {
+        "en": "The study uses a 100-word email workload to compare direct, indirect, and buried water use, proposes a Water Productivity Index, and discusses data-center concentration, water stress, desalination-linked energy infrastructure, disclosure, and regulation.",
+        "zh": "该研究使用一项 100 词电子邮件工作负载来比较直接、间接和隐含的用水量，提出了水生产力指数，并讨论了数据中心集中度、水资源压力、与海水淡化相关的能源基础设施、信息披露和监管。"
+      },
+      "limitations": {
+        "en": "The study is limited by highly variable workloads requiring broad-range estimates, self-reported and incompletely audited ESG data, the subjective definition of equivalent human–AI work, an approximate task-allocation assumption for human office water use, illustrative enterprise-scale calculations without actual corporate data, untrained ARIMA/Prophet forecasts lacking historical time-series inputs, and the absence of primary data separating AI from non-AI workloads.",
+        "zh": "本研究的局限包括工作负载差异极大而必须采用宽泛区间估计、企业自行报告且审计不完整的ESG数据、人类与人工智能等效工作定义的主观性、将人类办公用水分摊至具体任务的近似假设、缺乏实际企业数据的示例性企业规模计算、尚未使用历史时间序列数据训练的ARIMA/Prophet预测模型，以及缺少将人工智能工作负载与非人工智能工作负载区分开的原始数据。"
+      },
+      "domains": [
+        "urban_water"
+      ],
+      "methods": [
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-01T07:30:15+00:00"
+    },
     {
       "id": "SRC_DOI_10-1080-15481603-2026-2733791_ad63bf0238af",
       "title": "FloodClaw-ST: leveraging LLM test-time spatial reasoning for urban flood preparedness",
