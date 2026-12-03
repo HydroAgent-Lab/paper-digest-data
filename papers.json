@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:30:15+00:00",
+  "generated_at": "2026-12-03T07:30:06+00:00",
   "count": 242,
   "papers": [
     {
@@ -10,19 +10,20 @@
       "included_on": "2026-12-01",
       "date": "2026-12-01",
       "authors": [
+        "Mansur Beştaş",
         "Beştaş, Mansur"
       ],
-      "authors_total": 1,
-      "venue": null,
-      "url": "https://zenodo.org/records/24465633",
-      "doi": "10.5281/zenodo.24465633",
+      "authors_total": 2,
+      "venue": "International Journal of Contemporary Economics and Administrative Sciences",
+      "url": "https://doi.org/10.5281/zenodo.24465632",
+      "doi": "10.5281/zenodo.24465632",
       "summary": {
-        "en": "A quantitative cross-scale study compares the water footprint of LLMs with that of human knowledge workers and examines geographic and seasonal water-stress implications of AI infrastructure.",
-        "zh": "一项定量跨尺度研究比较了 LLM 与人类知识工作者的水足迹，并考察了 AI 基础设施在地理和季节性水资源压力方面的影响。"
+        "en": "A quantitative study compares the water footprint of LLM workloads with equivalent human knowledge work, including scope definitions, geographic water-stress analysis, temporal demand considerations, and policy recommendations.",
+        "zh": "一项定量研究比较了 LLM 工作负载与等效人类知识工作的水足迹，包括范围定义、地理水压力分析、时间需求考量和政策建议。"
       },
       "details": {
-        "en": "The study uses a 100-word email workload to compare direct, indirect, and buried water use, proposes a Water Productivity Index, and discusses data-center concentration, water stress, desalination-linked energy infrastructure, disclosure, and regulation.",
-        "zh": "该研究使用一项 100 词电子邮件工作负载来比较直接、间接和隐含的用水量，提出了水生产力指数，并讨论了数据中心集中度、水资源压力、与海水淡化相关的能源基础设施、信息披露和监管。"
+        "en": "The paper develops a direct/indirect/buried-water framework, uses a 100-word email as a unit workload, compares LLM and human task-related water costs, examines data-center concentration in water-stressed areas, proposes a Water Productivity Index, and discusses disclosure and siting regulation.",
+        "zh": "该论文建立了直接水、间接水和隐含水框架，以一封 100-word 电子邮件作为单位工作负载，比较 LLM 和人类与任务相关的用水成本，考察数据中心在水资源紧张地区的集中情况，提出 Water Productivity Index，并讨论信息披露和选址监管。"
       },
       "limitations": {
         "en": "The study is limited by highly variable workloads requiring broad-range estimates, self-reported and incompletely audited ESG data, the subjective definition of equivalent human–AI work, an approximate task-allocation assumption for human office water use, illustrative enterprise-scale calculations without actual corporate data, untrained ARIMA/Prophet forecasts lacking historical time-series inputs, and the absence of primary data separating AI from non-AI workloads.",
@@ -34,7 +35,7 @@
       "methods": [
         "benchmarks"
       ],
-      "updated_at": "2026-12-01T07:30:15+00:00"
+      "updated_at": "2026-12-03T07:30:06+00:00"
     },
     {
       "id": "SRC_DOI_10-1080-15481603-2026-2733791_ad63bf0238af",
