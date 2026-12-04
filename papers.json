@@ -1,8 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:30:06+00:00",
-  "count": 242,
+  "generated_at": "2026-12-04T07:30:27+00:00",
+  "count": 243,
   "papers": [
+    {
+      "id": "SRC_ARXIV_2612-01303_fee213013973",
+      "title": "Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers",
+      "type": "preprint",
+      "included_on": "2026-12-04",
+      "date": "2026-12-01",
+      "authors": [
+        "Binyao Guo",
+        "Honghui Du"
+      ],
+      "authors_total": 2,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.01303v1",
+      "doi": null,
+      "summary": {
+        "en": "A fine-tuned small language model generates and improves verified groundwater-flow solvers from plain-English problem statements.",
+        "zh": "一个经过微调的小型语言模型根据纯英文问题陈述生成并改进经过验证的地下水流动求解器。"
+      },
+      "details": {
+        "en": "The work trains Qwen3-8B on programmatically generated and numerically verified solver examples for two-dimensional steady Darcy flow, then evaluates solver correctness, convergence, and responses to changed physical conditions.",
+        "zh": "该研究在针对二维稳态 Darcy 流程序化生成且经过数值验证的求解器示例上训练 Qwen3-8B，然后评估求解器的正确性、收敛性以及对变化的物理条件的响应。"
+      },
+      "limitations": {
+        "en": "The study is limited to one linear elliptic equation in two dimensions on rectangular domains, defines OOD only as held-out combinations of seen ingredients, and evaluates open models from the Qwen3 family.",
+        "zh": "该研究局限于矩形区域上的一种二维线性椭圆方程，将分布外情况仅定义为已见要素的留出组合，并评估了Qwen3系列的开源模型。"
+      },
+      "domains": [
+        "groundwater"
+      ],
+      "methods": [
+        "fine_tuning_domain_models",
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-04T07:30:27+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-24465633_721d91b9466c",
       "title": "Comparative Water Footprint of Human Knowledge Workers and Large Language Models: A Cross-Scale Temporal Forecasting Study (2020–2050)",
