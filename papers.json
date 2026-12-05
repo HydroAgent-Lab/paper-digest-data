@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T07:30:27+00:00",
+  "generated_at": "2026-12-05T07:30:06+00:00",
   "count": 243,
   "papers": [
     {
@@ -115,22 +115,22 @@
       "title": "Noah-MP-bench: Are AI-Generated Land Surface Model Changes Physically Consistent?",
       "type": "preprint",
       "included_on": "2026-11-28",
-      "date": "2026-11-28",
+      "date": "2026-12-04",
       "authors": [
-        "Koutian WU",
-        "Wu, Koutian"
+        "Wu, Koutian",
+        "Koutian WU"
       ],
       "authors_total": 2,
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "url": "https://doi.org/10.5281/zenodo.24616162",
-      "doi": "10.5281/zenodo.24616162",
+      "url": "https://zenodo.org/records/24840135",
+      "doi": "10.5281/zenodo.24840135",
       "summary": {
-        "en": "A benchmark evaluates whether an AI coding agent can make physically consistent changes to the Noah-MP land surface model.",
-        "zh": "一项基准测试评估 AI 编程代理能否对 Noah-MP 陆面模型进行物理一致的修改。"
+        "en": "A benchmark evaluates whether an AI coding agent can make physically consistent changes to the Noah-MP land surface model, including snow, runoff, and water-conservation behavior.",
+        "zh": "一项基准测试评估 AI 编程代理能否对 Noah-MP 陆面模型进行符合物理一致性的修改，包括积雪、径流和水分守恒行为。"
       },
       "details": {
-        "en": "The preprint introduces Noah-MP-bench, which converts documented developer changes into coding tasks based on written physical objectives. Generated model changes are evaluated through controlled numerical experiments checking process response, timing, conservation, and dependence on physical state. Codex passed 14 of 17 scored attempts across six tasks, with failures concentrated on basal snow drainage.",
-        "zh": "该预印本介绍了 Noah-MP-bench，它根据书面物理目标，将有文档记录的开发者修改转换为编码任务。生成的模型修改通过受控数值实验进行评估，检查过程响应、时序、守恒性以及对物理状态的依赖性。在六项任务中，Codex 在 17 次计分尝试中通过了 14 次，失败主要集中在积雪底部排水方面。"
+        "en": "The preprint introduces Noah-MP-bench, where AI systems modify existing land-surface-model code from written physical objectives. Controlled numerical experiments evaluate response magnitude and timing, conservation, and dependence on physical state. Codex passed 14 of 17 scored attempts across tasks involving snow compaction, runoff, crop carbon balance, and urban initialization, while failures included basal snow drainage and violations of water conservation.",
+        "zh": "该预印本介绍了 Noah-MP-bench，其中 AI 系统根据书面物理目标修改现有陆面模型代码。受控数值实验评估响应幅度和时间、守恒性以及对物理状态的依赖性。在涉及积雪压实、径流、作物碳平衡和城市初始化的任务中，Codex 在 17 次评分尝试中通过了 14 次；失败情况包括积雪底部排水和违反水分守恒。"
       },
       "limitations": {
         "en": "The study is limited to one model, seven tasks, and small, non-comparable samples, while its short, idealized process tests leave some model branches and errors unexamined and two criteria depend on agreement with the developer’s change.",
@@ -143,7 +143,7 @@
         "benchmarks",
         "agents_tool_use"
       ],
-      "updated_at": "2026-11-30T07:30:16+00:00"
+      "updated_at": "2026-12-05T07:30:06+00:00"
     },
     {
       "id": "SRC_DOI_10-3390-environments13120644_435a9f2a725d",
