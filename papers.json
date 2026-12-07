@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T07:30:13+00:00",
+  "generated_at": "2026-12-07T07:30:06+00:00",
   "count": 243,
   "papers": [
     {
@@ -8574,28 +8574,28 @@
     }
   ],
   "highlights": {
-    "week_start": "2026-11-30",
-    "updated_at": "2026-11-30T07:10:06+00:00",
+    "week_start": "2026-12-07",
+    "updated_at": "2026-12-07T07:10:26+00:00",
     "papers": [
-      {
-        "id": "SRC_ARXIV_2611-23323_0f8b9320c371",
-        "why_it_matters": {
-          "en": "HydroMind shows that an LLM agent’s research claims in hydrological modeling became substantially more checkable when the harness enforced fixed model execution and research-record procedures: unsupported claims fell from 30% to 5%, while claims with statistical support rose from 48% to 83%. This is a concrete advance for auditable, autonomous hydrological research.",
-          "zh": "HydroMind 表明，在水文建模中，通过工具框架强制固定模型执行并记录研究过程，LLM 智能体的研究结论可核查性显著提高：不成立的结论从 30% 降至 5%，包含统计支持的结论从 48% 升至 83%。这为可审计的自主水文研究提供了具体进展。"
-        }
-      },
       {
         "id": "SRC_ARXIV_2611-32046_1f7e1c213bb6",
         "why_it_matters": {
-          "en": "AgenticAI-Control directly targets urban flood and sewer-overflow mitigation by combining LLM agents with multi-source meteorological warnings and engineering expertise. In simulations of 10 real-world rainfall events in an eastern China combined-sewer catchment, it reduced aggregated flood and overflow volumes by 69.1–90.6% versus rule-based control, demonstrating a substantial water-management application of LLM agents.",
-          "zh": "AgenticAI-Control 直接面向城市内涝和溢流控制，将 LLM 智能体、多源气象预警与工程知识结合起来。在中国东部某合流制排水流域的 10 场真实降雨事件模拟中，相比基于规则的控制，洪水和溢流总量减少了 69.1%–90.6%，展示了 LLM 智能体在水务管理中的显著应用价值。"
+          "en": "AgenticAI-Control directly connects LLM agents with urban drainage operations by assimilating multi-source meteorological warnings. In simulations of 10 real rainfall events, it reduced combined flood and sewer-overflow volumes by 69.1–90.6% versus rule-based control, while standardized prompts and workflow constraints narrowed performance differences across four LLMs.",
+          "zh": "AgenticAI-Control 将大语言模型智能体与城市排水运行控制直接结合，能够融合多源气象预警信息。在覆盖10场真实降雨事件的模拟中，相比基于规则的控制，其综合洪水和溢流量减少了69.1%–90.6%；标准化提示词和模块化流程约束也缩小了四种大语言模型之间的性能差异。"
+        }
+      },
+      {
+        "id": "SRC_ARXIV_2612-01303_fee213013973",
+        "why_it_matters": {
+          "en": "This work shows that a small open language model can generate groundwater-flow solvers from natural-language specifications when trained on programmatically generated, numerically verified examples. The fine-tuned model passed 99.7% of in-distribution and 99.8% of held-out-combination tests, while minimal-pair augmentation improved its ability to distinguish changed physical conditions from 45% to 87%.",
+          "zh": "该研究表明，在程序生成且经过数值验证的样本上训练后，小型开源语言模型能够根据自然语言描述生成地下水流动求解器。微调模型在分布内测试和未见组合测试中的通过率分别为99.7%和99.8%；加入最小对立样本后，它区分物理条件变化的能力从45%提高到87%。"
         }
       },
       {
         "id": "SRC_DOI_10-1021-acs-est-6c09725_2776fb045c27",
         "why_it_matters": {
-          "en": "TP-Agent advances prediction of pollutant transformation products in oxidative water treatment by combining an LLM with retrieval and executable structural edits. On 231 parent-disjoint reactions, it achieved 78.8% strict Top-5 accuracy versus 65.8% for a bare LLM, while 92.7% of 1,095 candidates had inspectable structural records for HRMS follow-up.",
-          "zh": "TP-Agent 通过结合 LLM、检索和可执行的结构编辑，推进了氧化水处理过程中污染物转化产物的预测。在 231 个母体分离反应上，其严格 Top-5 准确率达到 78.8%，高于基础 LLM 的 65.8%；同时，1,095 个候选物中有 92.7% 具备可检查的结构记录，可支持后续高分辨质谱分析。"
+          "en": "TP-Agent applies an LLM, retrieval, and executable atom/bond edits to pollutant transformation-product prediction in oxidative water treatment, producing inspectable candidate records. On 231 parent-disjoint reactions, it reached 78.8% strict Top-5 accuracy versus 65.8% for a bare LLM and 76.2% for standalone RAG; the abstract also reports that retrieval supplied most of the gain and that the difference from RAG was not statistically significant.",
+          "zh": "TP-Agent 将大语言模型、检索和可执行的原子/键编辑用于氧化水处理中的污染物转化产物预测，并生成可检查的候选结构记录。在231个母体分离反应上，其严格Top-5准确率为78.8%，高于基础大语言模型的65.8%和独立RAG的76.2%；摘要同时指出，准确率提升主要来自检索，且与RAG的差异没有统计显著性。"
         }
       }
     ]
