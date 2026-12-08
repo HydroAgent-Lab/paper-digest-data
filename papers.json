@@ -1,8 +1,134 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:30:06+00:00",
-  "count": 243,
+  "generated_at": "2026-12-08T07:30:04+00:00",
+  "count": 247,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1609-aaai-v40i48-42384_7898a398c807",
+      "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
+      "type": "preprint",
+      "included_on": "2026-12-08",
+      "date": "2026-12-04",
+      "authors": [
+        "Roman Sultimov",
+        "Mikhail Mozikov",
+        "Dmitrii Abramov",
+        "Maria Kovalchuk"
+      ],
+      "authors_total": 9,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.06788v1",
+      "doi": "10.1609/aaai.v40i48.42384",
+      "summary": {
+        "en": "RESPOND is a multi-agent platform that couples flood forecasting with LLM-enhanced simulation of human behavior during disasters.",
+        "zh": "RESPOND 是一个多智能体平台，将洪水预报与 LLM 增强的灾害期间人类行为模拟相结合。"
+      },
+      "details": {
+        "en": "The preprint presents a demo platform for what-if and predicted disaster scenarios. It combines high-fidelity flood forecasting with an agent-based population model, using LLM modules to reason over alerts, road closures, social signals, and changing water levels, and to simulate evacuation, resource seeking, and communication.",
+        "zh": "该预印本介绍了一个用于假设性和预测性灾害情景的演示平台。它将高保真洪水预报与基于智能体的人口模型相结合，使用 LLM 模块对警报、道路封闭、社会信号和不断变化的水位进行推理，并模拟疏散、资源寻找和通信。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "floods",
+        "urban_water"
+      ],
+      "methods": [
+        "multi_agent"
+      ],
+      "updated_at": "2026-12-08T07:30:04+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-24962768_c760114175b1",
+      "title": "Multiple steady states in activated sludge models (ASM1 and ASM3): uniqueness theorems verified in Lean 4, interval-arithmetic counterexamples, and computer-assisted proofs for realistic operation between 10 and 20 °C",
+      "type": "preprint",
+      "included_on": "2026-12-08",
+      "date": "2026-12-07",
+      "authors": [
+        "Campozano, Luis"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/24962768",
+      "doi": "10.5281/zenodo.24962768",
+      "summary": {
+        "en": "A formal and computer-assisted study of uniqueness, multiplicity, and nitrification hysteresis in activated-sludge wastewater-treatment models, with Lean 4 and interval-arithmetic verification.",
+        "zh": "一项关于活性污泥废水处理模型中唯一性、多重性和硝化滞回的形式化且计算机辅助的研究，采用 Lean 4 和区间算术进行验证。"
+      },
+      "details": {
+        "en": "The preprint analyzes ASM1 and ASM3 steady states under realistic wastewater-treatment operating conditions, providing formal uniqueness theorems, interval-arithmetic counterexamples, and certified computations over 10–20 °C. It also reports AI-agent involvement in producing the models, proofs, programs, and first draft.",
+        "zh": "该预印本分析了现实废水处理运行条件下的 ASM1 和 ASM3 稳态，给出了形式化唯一性定理、区间算术反例，以及在 10–20 °C 范围内的经认证计算。该研究还报告了 AI 代理参与模型、证明、程序和初稿的生成。"
+      },
+      "limitations": {
+        "en": "The study is limited to completely mixed tanks with an ideal settler and simplified ASM1/ASM3 formulations, restricted hypotheses and treatment thresholds, selected published kinetic parameter sets, temperatures from 10 to 20 °C, and stability results that are not fully formalized in Lean.",
+        "zh": "该研究局限于采用理想沉淀池的完全混合反应池和简化的ASM1/ASM3模型，受限于特定假设与处理阈值、选定的已发表动力学参数集以及10至20°C的温度范围，且部分稳定性结果尚未在Lean中完全形式化。"
+      },
+      "domains": [
+        "urban_water",
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-12-08T07:30:04+00:00"
+    },
+    {
+      "id": "SRC_URL_https-www-sciencedirect-com-science-article-pii_61d5a126b4a7",
+      "title": "An LLM-assisted framework for short-term reservoir release scheduling using data-driven and rule-based alternatives",
+      "type": "published",
+      "included_on": "2026-12-08",
+      "date": null,
+      "authors": [],
+      "authors_total": 0,
+      "venue": "Environmental Modelling & Software",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1364815226004007?dgcid=rss_sd_all",
+      "doi": null,
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-08T07:30:04+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-24924201_1613ed5eba21",
+      "title": "A growth and yield cost without a consistent drought benefit: 554 direct comparisons of constitutive and drought-inducible promoters in transgenic plants",
+      "type": "preprint",
+      "included_on": "2026-12-08",
+      "date": "2026-12-07",
+      "authors": [
+        "Oksal, Erçin",
+        "Oksal, Hatice Diğdem"
+      ],
+      "authors_total": 2,
+      "venue": null,
+      "url": "https://zenodo.org/records/24924201",
+      "doi": "10.5281/zenodo.24924201",
+      "summary": {
+        "en": "A preprint evidence map reviewing 554 direct comparisons of constitutive versus drought-inducible promoters in transgenic plants, finding no consistent drought benefit from inducible promoters.",
+        "zh": "一份预印本证据图谱，对转基因植物中组成型启动子与干旱诱导型启动子的554项直接比较进行了综述，发现诱导型启动子并未带来一致的抗旱益处。"
+      },
+      "details": {
+        "en": "The review synthesizes growth, yield, drought, and survival outcomes across transgenic plant studies and reports that inducible promoters may remove growth costs but do not consistently improve yield under drought. Records were screened using language models.",
+        "zh": "该综述综合了转基因植物研究中的生长、产量、干旱和存活结果，并报告称，诱导型启动子可能消除生长代价，但并不能一致地提高干旱条件下的产量。记录筛选使用了语言模型。"
+      },
+      "limitations": {
+        "en": "The review is limited by incomplete database coverage and retrieval, AI-based rather than independent human screening, partial assessment of potentially eligible records, a non-census corpus concentrated in model species, promoter pairings and controlled experiments, and sparse or inconsistent reporting that prevents a reliable quantitative synthesis.",
+        "zh": "该综述的局限包括数据库覆盖和文献获取不完整、采用人工智能而非独立人类审查、仅部分评估潜在合格记录、证据库并非全集且集中于模式物种、特定启动子组合和受控实验，以及报告稀疏或不一致而无法进行可靠的定量综合。"
+      },
+      "domains": [],
+      "methods": [],
+      "updated_at": "2026-12-08T07:30:04+00:00"
+    },
     {
       "id": "SRC_ARXIV_2612-01303_fee213013973",
       "title": "Verified Numerics from Natural Language: Teaching a Small Language Model to Write Groundwater-Flow Solvers",
@@ -196,7 +322,7 @@
         "Dan Lu"
       ],
       "authors_total": 4,
-      "venue": "Environmental Modelling & Software",
+      "venue": "Environmental Modelling &amp; Software",
       "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
       "doi": "10.1016/j.envsoft.2026.107253",
       "summary": {
@@ -211,7 +337,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-11-27T07:30:16+00:00"
+      "updated_at": "2026-12-08T07:30:04+00:00"
     },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
