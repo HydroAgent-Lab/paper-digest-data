@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:30:04+00:00",
+  "generated_at": "2026-12-09T07:30:06+00:00",
   "count": 247,
   "papers": [
     {
@@ -106,20 +106,22 @@
       "included_on": "2026-12-08",
       "date": "2026-12-07",
       "authors": [
+        "Erçin Oksal",
+        "Hatice Diğdem Oksal",
         "Oksal, Erçin",
         "Oksal, Hatice Diğdem"
       ],
-      "authors_total": 2,
-      "venue": null,
-      "url": "https://zenodo.org/records/24924201",
-      "doi": "10.5281/zenodo.24924201",
+      "authors_total": 4,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.24924200",
+      "doi": "10.5281/zenodo.24924200",
       "summary": {
-        "en": "A preprint evidence map reviewing 554 direct comparisons of constitutive versus drought-inducible promoters in transgenic plants, finding no consistent drought benefit from inducible promoters.",
-        "zh": "一份预印本证据图谱，对转基因植物中组成型启动子与干旱诱导型启动子的554项直接比较进行了综述，发现诱导型启动子并未带来一致的抗旱益处。"
+        "en": "A preprint evidence map reviews 554 direct comparisons of constitutive versus drought-inducible promoters in transgenic plants, finding no consistent drought-related yield benefit and substantial dependence on gene and environment.",
+        "zh": "一项预印本证据图谱回顾了转基因植物中组成型启动子与干旱诱导型启动子的554项直接比较，发现不存在一致的干旱相关产量益处，并且结果在很大程度上取决于基因和环境。"
       },
       "details": {
-        "en": "The review synthesizes growth, yield, drought, and survival outcomes across transgenic plant studies and reports that inducible promoters may remove growth costs but do not consistently improve yield under drought. Records were screened using language models.",
-        "zh": "该综述综合了转基因植物研究中的生长、产量、干旱和存活结果，并报告称，诱导型启动子可能消除生长代价，但并不能一致地提高干旱条件下的产量。记录筛选使用了语言模型。"
+        "en": "The work synthesizes published experiments on drought-inducible promoter strategies across crops and evaluates growth, yield, and survival outcomes under drought. Records were screened by language models, making LLM-based screening part of the review workflow.",
+        "zh": "该工作综合了关于作物中干旱诱导型启动子策略的已发表实验，并评估了干旱条件下的生长、产量和存活结果。记录由语言模型进行筛选，使基于LLM的筛选成为该综述工作流程的一部分。"
       },
       "limitations": {
         "en": "The review is limited by incomplete database coverage and retrieval, AI-based rather than independent human screening, partial assessment of potentially eligible records, a non-census corpus concentrated in model species, promoter pairings and controlled experiments, and sparse or inconsistent reporting that prevents a reliable quantitative synthesis.",
@@ -127,7 +129,7 @@
       },
       "domains": [],
       "methods": [],
-      "updated_at": "2026-12-08T07:30:04+00:00"
+      "updated_at": "2026-12-09T07:30:06+00:00"
     },
     {
       "id": "SRC_ARXIV_2612-01303_fee213013973",
