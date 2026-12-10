@@ -1,8 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T07:30:06+00:00",
-  "count": 247,
+  "generated_at": "2026-12-10T07:30:13+00:00",
+  "count": 248,
   "papers": [
+    {
+      "id": "SRC_DOI_10-21203-rs-3-rs-7785899-v1_9208acf761d3",
+      "title": "Knowledge-Infused Language Models for the Water and Sustainability Domain",
+      "type": "preprint",
+      "included_on": "2026-12-10",
+      "date": "2026-12-08",
+      "authors": [
+        "Zhiyong Jason Ren",
+        "Jun‐Jie Zhu",
+        "Jinyue Jiang",
+        "Meiqi Yang"
+      ],
+      "authors_total": 7,
+      "venue": "Research Square",
+      "url": "https://doi.org/10.21203/rs.3.rs-7785899/v1",
+      "doi": "10.21203/rs.3.rs-7785899/v1",
+      "summary": {
+        "en": "Develops and benchmarks domain-specific small language models for water sustainability and critical water infrastructure applications.",
+        "zh": "开发并基准测试面向水可持续性和关键水基础设施应用的领域特定小型语言模型。"
+      },
+      "details": {
+        "en": "The preprint presents a framework for adapting and post-training small language models using curated water-domain corpora, benchmarks them against larger LLMs, and evaluates performance on technical water questions including treatment, system integration, technology comparison, and decarbonization.",
+        "zh": "该预印本提出了一个框架，利用精选的水领域语料库对小型语言模型进行适配和后训练，将其与更大型的LLM进行基准比较，并评估其在包括处理、系统集成、技术比较和脱碳在内的技术性水问题上的性能。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "fine_tuning_domain_models",
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-10T07:30:13+00:00"
+    },
     {
       "id": "SRC_DOI_10-1609-aaai-v40i48-42384_7898a398c807",
       "title": "RESPOND: Realistic Environment Simulation of Population and Natural Disasters with LLM-Driven Agents",
@@ -324,7 +361,7 @@
         "Dan Lu"
       ],
       "authors_total": 4,
-      "venue": "Environmental Modelling &amp; Software",
+      "venue": "Environmental Modelling & Software",
       "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
       "doi": "10.1016/j.envsoft.2026.107253",
       "summary": {
@@ -339,7 +376,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-12-08T07:30:04+00:00"
+      "updated_at": "2026-12-10T07:30:13+00:00"
     },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
