@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T07:30:13+00:00",
-  "count": 248,
+  "generated_at": "2026-12-11T07:30:16+00:00",
+  "count": 249,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1016-j-jhydrol-2026-136963_2f08a53e3993",
+      "title": "Intelligent mining of reservoir flood control optimized operation rules based on large language model",
+      "type": "published",
+      "included_on": "2026-12-11",
+      "date": "2026-12-01",
+      "authors": [
+        "Zhong-kai Feng",
+        "Yan-li Zheng",
+        "Hong-wu Tang",
+        "Yang Xiao"
+      ],
+      "authors_total": 8,
+      "venue": "Journal of Hydrology",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.136963",
+      "doi": "10.1016/j.jhydrol.2026.136963",
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-11T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-21203-rs-3-rs-7785899-v1_9208acf761d3",
       "title": "Knowledge-Infused Language Models for the Water and Sustainability Domain",
