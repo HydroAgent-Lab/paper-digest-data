@@ -1,8 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T07:30:24+00:00",
-  "count": 251,
+  "generated_at": "2026-12-15T07:30:11+00:00",
+  "count": 252,
   "papers": [
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25178646_e7b7b0b7e66f",
+      "title": "A Lean proof of the telescoping catchment water balance and its runoff bound",
+      "type": "preprint",
+      "included_on": "2026-12-15",
+      "date": "2026-12-14",
+      "authors": [
+        "Hart, Justin D."
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/25178646",
+      "doi": "10.5281/zenodo.25178646",
+      "summary": {
+        "en": "A preprint presents a Lean 4, machine-checked proof of the telescoping catchment water balance and a runoff bound, with an AI research agent contributing to the proof artifact and workflow.",
+        "zh": "一篇预印本介绍了流域水量平衡望远镜求和和径流界的 Lean 4 机器检查证明，其中 AI 研究代理参与了证明工件和工作流程。"
+      },
+      "details": {
+        "en": "The work formalizes storage-change telescoping, the closed-storage runoff identity, and runoff bounds under stated assumptions. It also reports a secondary soil-carbon analysis and describes Lean-kernel verification and sandboxed reruns.",
+        "zh": "该工作形式化了所述假设下的储存变化望远镜求和、封闭储存径流恒等式和径流界。该工作还报告了次要的土壤碳分析，并描述了 Lean 内核验证和沙箱化重跑。"
+      },
+      "limitations": {
+        "en": "The study is limited to a discrete-time, closed-boundary water balance, excludes continuous-time settings, uncertain terms, and leakage, transfers, or abstraction, leaves the Budyko bounds unproved, and reports limited power for its soil-carbon test.",
+        "zh": "该研究局限于离散时间、封闭边界的水量平衡，未涵盖连续时间情形、不确定项以及渗漏、转移或取水，并且尚未证明 Budyko 界限，其土壤碳测试的统计效力也有限。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-12-15T07:30:11+00:00"
+    },
     {
       "id": "SRC_URL_https-aisel-aisnet-org-icis2026-sustenv-sustenv_fc015026f674",
       "title": "Help Yourself: Chatbot-Based First Aid Support for Citizens in Flood Situations",
