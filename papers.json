@@ -1,8 +1,81 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T07:30:11+00:00",
-  "count": 252,
+  "generated_at": "2026-12-16T07:30:00+00:00",
+  "count": 254,
   "papers": [
+    {
+      "id": "SRC_DOI_10-31223-x5bv7s_e3dad2db7d52",
+      "title": "HydroAppStore: A Unified Platform for Publishing and Executing Hydrological Research Software",
+      "type": "preprint",
+      "included_on": "2026-12-16",
+      "date": "2026-12-15",
+      "authors": [
+        "Carlos Erazo",
+        "Samrat Shrestha",
+        "Ibrahim Demir"
+      ],
+      "authors_total": 3,
+      "venue": null,
+      "url": "https://eartharxiv.org/repository/object/16691/",
+      "doi": "10.31223/x5bv7s",
+      "summary": {
+        "en": "HydroAppStore is a platform for publishing, executing, and reproducing hydrological research software, with AI-assisted adaptation and evaluated language-model responses.",
+        "zh": "HydroAppStore 是一个用于发布、执行和复现水文研究软件的平台，支持 AI 辅助适配和经过评估的语言模型响应。"
+      },
+      "details": {
+        "en": "The preprint presents a platform supporting multiple software release types, browser or container execution, versioning, provenance, input contracts, reproducibility, and AI-assisted adaptation. It evaluates 18 listings, repeated executions, container and browser performance, language-model responses, and a Hurricane Helene data-to-analysis workflow.",
+        "zh": "该预印本介绍了一个支持多种软件发布类型、浏览器或容器执行、版本控制、溯源、输入契约、可复现性和 AI 辅助适配的平台。该平台评估了 18 个条目、重复执行、容器和浏览器性能、语言模型响应，以及 Hurricane Helene 数据到分析的工作流。"
+      },
+      "limitations": {
+        "en": "The study was limited by evaluation on a single locally deployed laptop, an unknown broker capacity, hardware-dependent browser performance, an author-assembled catalog and predefined assistant tasks, package-availability constraints in Pyodide and webR, uncalibrated NGIAB configurations requiring external data preparation, repeatability testing in only one environment, and deployment-specific firewall and network-policy constraints.",
+        "zh": "本研究的局限包括仅在一台本地部署的笔记本电脑上进行评估、代理服务器容量未知、浏览器性能受硬件影响、目录由作者构建且助手任务为预先设定、Pyodide 和 webR 受软件包可用性限制、NGIAB 配置未经校准且需要外部数据准备、可重复性测试仅覆盖一种执行环境，以及部署特定的防火墙和网络策略限制。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-12-16T07:30:00+00:00"
+    },
+    {
+      "id": "SRC_ARXIV_2612-21545_21530f177487",
+      "title": "From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment",
+      "type": "preprint",
+      "included_on": "2026-12-16",
+      "date": "2026-12-14",
+      "authors": [
+        "Senyuan Gu",
+        "Ruihong Qiu",
+        "Mudi Zhai",
+        "Jiaying Li"
+      ],
+      "authors_total": 11,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.21545v1",
+      "doi": null,
+      "summary": {
+        "en": "A retrieval-augmented multi-agent framework generates wastewater-treatment digital twins and supports simulation, anomaly diagnosis, corrective control, and multi-objective operational optimization.",
+        "zh": "一种检索增强的多智能体框架生成废水处理数字孪生体，并支持仿真、异常诊断、纠正控制和多目标运行优化。"
+      },
+      "details": {
+        "en": "The preprint combines mechanistic wastewater-process models, an engineering knowledge base, domain-specialized agents, and operational tools to diagnose disturbances and optimize treatment performance, energy use, and greenhouse-gas emissions under human oversight.",
+        "zh": "该预印本结合了机理性废水处理过程模型、工程知识库、领域专用智能体和运行工具，在人工监督下诊断扰动，并优化处理性能、能源使用和温室气体排放。"
+      },
+      "limitations": {
+        "en": "The study is a proof of concept based on historical observations and simulated interventions, so transferability across treatment configurations, disturbances, and operating regimes remains unestablished; accuracy depends on data quality and model reliability, the staged optimization does not guarantee a global optimum, and task flexibility is limited by the available tools, skills, and diagnostic guidance.",
+        "zh": "该研究是基于历史观测和模拟干预的概念验证，因此其在不同处理配置、扰动和运行条件下的可迁移性尚未得到证实；结果准确性取决于数据质量和模型可靠性，分阶段优化不保证获得全局最优解，任务灵活性也受到可用工具、技能和诊断指导的限制。"
+      },
+      "domains": [
+        "urban_water",
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "multi_agent",
+        "rag_knowledge_graphs"
+      ],
+      "updated_at": "2026-12-16T07:30:00+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-25178646_e7b7b0b7e66f",
       "title": "A Lean proof of the telescoping catchment water balance and its runoff bound",
