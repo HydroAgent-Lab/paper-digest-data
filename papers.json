@@ -1,8 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T07:30:00+00:00",
-  "count": 254,
+  "generated_at": "2026-12-17T07:30:06+00:00",
+  "count": 256,
   "papers": [
+    {
+      "id": "SRC_DOI_10-31223-x5qz6v_eef2237197c6",
+      "title": "HydroTutor: An On-Device Multi-Agent System for Multimodal Hydrology Education",
+      "type": "preprint",
+      "included_on": "2026-12-17",
+      "date": "2026-12-17",
+      "authors": [
+        "Muhammad Suhaib Rashid",
+        "Ramteja Sajja",
+        "Ibrahim Demir"
+      ],
+      "authors_total": 3,
+      "venue": null,
+      "url": "https://eartharxiv.org/repository/object/16753/",
+      "doi": "10.31223/x5qz6v",
+      "summary": {
+        "en": "HydroTutor is an on-device multimodal multi-agent tutor for hydrology education, using a local language model and retrieval to generate lessons, diagrams, charts, quizzes, and narration.",
+        "zh": "HydroTutor 是一个用于水文学教育的设备端多模态多智能体辅导系统，使用本地语言模型和检索来生成课程、示意图、图表、测验和旁白。"
+      },
+      "details": {
+        "en": "The preprint presents a browser-based tutor that generates multimodal hydrology lessons locally. It evaluates message routing, structured-output recovery, chart delivery, retrieval-supported answer grounding, latency and memory, and user perceptions of generated visuals and local processing.",
+        "zh": "该预印本介绍了一个基于浏览器的辅导系统，可在本地生成多模态水文学课程。它评估了消息路由、结构化输出恢复、图表交付、检索支持的答案依据、延迟和内存，以及用户对生成视觉内容和本地处理的看法。"
+      },
+      "limitations": {
+        "en": "The evaluation measured technical feasibility rather than learning effectiveness, usability, engagement, or learners’ willingness to wait; it lacked expert assessment of scientific accuracy and validation of the vision-language ratings, did not compare the multi-agent design with a single-prompt configuration, used only one language model, image model, browser, and 8 GB GPU despite a 9.9 GB image-model download, showed participants a walkthrough with shortened waiting times rather than having them use the system directly, and screened test questions for knowledge-base coverage, limiting theiz?",
+        "zh": "该评估衡量的是技术可行性，而非学习效果、可用性、参与度或学习者等待的意愿；研究缺乏专家对科学准确性的评估，也未验证视觉语言模型评分的有效性，未将多智能体设计与单提示配置进行比较，仅使用了一种语言模型、一种图像模型、一个浏览器和一块 8 GB GPU（而图像模型下载量为 9.9 GB），让参与者观看了缩短等待时间的演示而非直接使用系统，并筛选了知识库覆盖的问题，因此限制了研究结果的普适性。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "multi_agent",
+        "multimodal"
+      ],
+      "updated_at": "2026-12-17T07:30:06+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-3390-geosciences16120536_1c96289de08b",
+      "title": "Flood Susceptibility Mapping: An LLM-Enhanced Systematic Review of Modelling Strategies, Validation, and SHAP-Based Feature Selection",
+      "type": "published",
+      "included_on": "2026-12-17",
+      "date": "2026-12-15",
+      "authors": [
+        "Mahdi Feizbahr",
+        "Nicholas Andres Brake",
+        "Homayoon Arbabkhah",
+        "Hossein Hariri Asli"
+      ],
+      "authors_total": 8,
+      "venue": "Geosciences",
+      "url": "https://doi.org/10.3390/geosciences16120536",
+      "doi": "10.3390/geosciences16120536",
+      "summary": {
+        "en": "A systematic review of flood-susceptibility modelling strategies, validation practices, and SHAP-based feature importance, using an LLM-generated and expert-verified database.",
+        "zh": "一项关于洪水易感性建模策略、验证实践和基于 SHAP 的特征重要性的系统综述，使用了由 LLM 生成并经专家验证的数据库。"
+      },
+      "details": {
+        "en": "The review analyzes 282 studies and compares modelling methods, target data, spatial resolution, external verification, and environmental variation in feature importance. It reports that Random Forest had strong overall evidence, model superiority was context-dependent, external verification was uncommon, and SHAP-supported feature selection varied by landscape setting.",
+        "zh": "该综述分析了 282 项研究，并比较了建模方法、目标数据、空间分辨率、外部验证以及特征重要性的环境变化。报告指出，Random Forest 具有较强的总体证据，模型优越性取决于具体情境，外部验证并不常见，而 SHAP 支持的特征选择因景观环境而异。"
+      },
+      "limitations": {
+        "en": "The review may exclude relevant recent or less-cited studies, its cross-study model comparisons are confounded by methodological differences, its environmental classifications may oversimplify complex overlapping conditions, and its SHAP synthesis is limited by only 23 studies, heterogeneous outputs, and sparse evidence for some environment–feature combinations.",
+        "zh": "该综述可能遗漏相关的近期或低被引研究，其跨研究模型比较受到方法差异的混杂影响，环境分类可能简化复杂且相互重叠的条件，且其SHAP综合分析受限于仅纳入23项研究、输出形式不一致以及部分环境—特征组合证据稀少。"
+      },
+      "domains": [
+        "floods"
+      ],
+      "methods": [],
+      "updated_at": "2026-12-17T07:30:06+00:00"
+    },
     {
       "id": "SRC_DOI_10-31223-x5bv7s_e3dad2db7d52",
       "title": "HydroAppStore: A Unified Platform for Publishing and Executing Hydrological Research Software",
@@ -235,8 +305,8 @@
         "zh": "该预印本提出了一个框架，利用精选的水领域语料库对小型语言模型进行适配和后训练，将其与更大型的LLM进行基准比较，并评估其在包括处理、系统集成、技术比较和脱碳在内的技术性水问题上的性能。"
       },
       "limitations": {
-        "en": null,
-        "zh": null
+        "en": "The study was limited by restricted MCQA sources and copyright constraints, limited GPU memory that constrained model scaling, and the prototype chatbot’s need for improvement in conversational scenarios.",
+        "zh": "该研究受到 MCQA 数据来源受限和版权限制、限制模型扩展的 GPU 内存不足，以及原型聊天机器人在对话场景中仍需改进等因素的限制。"
       },
       "domains": [
         "water_quality_ecology"
@@ -245,7 +315,7 @@
         "fine_tuning_domain_models",
         "benchmarks"
       ],
-      "updated_at": "2026-12-10T07:30:13+00:00"
+      "updated_at": "2026-12-17T07:30:06+00:00"
     },
     {
       "id": "SRC_DOI_10-1609-aaai-v40i48-42384_7898a398c807",
@@ -568,7 +638,7 @@
         "Dan Lu"
       ],
       "authors_total": 4,
-      "venue": "Environmental Modelling & Software",
+      "venue": "Environmental Modelling &amp; Software",
       "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
       "doi": "10.1016/j.envsoft.2026.107253",
       "summary": {
@@ -583,7 +653,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-12-10T07:30:13+00:00"
+      "updated_at": "2026-12-17T07:30:06+00:00"
     },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
