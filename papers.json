@@ -1,8 +1,138 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:30:06+00:00",
-  "count": 256,
+  "generated_at": "2026-12-18T07:30:13+00:00",
+  "count": 260,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1016-j-jhydrol-2026-137021_c9f0065a1ff1",
+      "title": "Leveraging online media and large language models to address flood depth observation scarcity in urban flood modelling",
+      "type": "published",
+      "included_on": "2026-12-18",
+      "date": "2026-12-01",
+      "authors": [
+        "V.V. Aaritha",
+        "Subrata Kumar Das",
+        "V. Chandrasekar",
+        "K. Sunilkumar"
+      ],
+      "authors_total": 5,
+      "venue": "Journal of Hydrology",
+      "url": "https://doi.org/10.1016/j.jhydrol.2026.137021",
+      "doi": "10.1016/j.jhydrol.2026.137021",
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-18T07:30:13+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25344016_a13ef50db40e",
+      "title": "How wetland weights and class composition change regional comparisons",
+      "type": "preprint",
+      "included_on": "2026-12-18",
+      "date": "2026-12-17",
+      "authors": [
+        "Rogers, Adam Anthony"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/25344016",
+      "doi": "10.5281/zenodo.25344016",
+      "summary": {
+        "en": "A preprint examines how wetland sampling weights and class composition affect regional comparisons, with ChatGPT assisting across analysis-related tasks.",
+        "zh": "一篇预印本研究了湿地抽样权重和类别构成如何影响区域比较，并由 ChatGPT 协助完成分析相关任务。"
+      },
+      "details": {
+        "en": "The study separates the effects of wetland sampling weights from changes in class composition in regional comparisons and applies Principles of Recorded Analysis. ChatGPT assisted with review, analysis, calculations, code, and editing.",
+        "zh": "该研究在区域比较中区分了湿地抽样权重的影响与类别构成变化的影响，并应用了 Principles of Recorded Analysis。ChatGPT 协助完成了审阅、分析、计算、代码编写和编辑。"
+      },
+      "limitations": {
+        "en": "The study is limited because its target populations differ, its adjusted comparisons are descriptive and do not establish design-based significance, and the varying class mixes across years prevent isolating ecological change over time.",
+        "zh": "该研究的局限在于其目标总体不同，调整后的比较仅具描述性且不能确立基于抽样设计的显著性，并且各年份类别构成的变化使其无法单独识别生态变化。"
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [],
+      "updated_at": "2026-12-18T07:30:13+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25344162_e1cb7eff64ad",
+      "title": "How local flood thresholds change the comparison of two Iowa gauges",
+      "type": "preprint",
+      "included_on": "2026-12-18",
+      "date": "2026-12-17",
+      "authors": [
+        "Rogers, Adam Anthony"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/25344162",
+      "doi": "10.5281/zenodo.25344162",
+      "summary": {
+        "en": "A preprint studies how common versus site-specific flood thresholds affect high-flow comparisons between two Iowa gauges, with ChatGPT assisting across analysis and coding tasks.",
+        "zh": "一篇预印本研究了通用洪水阈值与特定地点洪水阈值如何影响两个爱荷华州测站之间的高流量比较，其中ChatGPT协助完成分析和编码任务。"
+      },
+      "details": {
+        "en": "The work applies Recorded Analysis principles to compare high flows at two Iowa gauges under different threshold definitions.",
+        "zh": "该研究应用Recorded Analysis原则，根据不同的阈值定义比较两个爱荷华州测站的高流量。"
+      },
+      "limitations": {
+        "en": "The findings are convention-dependent and limited to two connected Iowa basins; short records, regulation, and shared drainage preclude treating the gauges as independent basin replicates, and the missing 2025 Wapello peak limits paired analyses to 2005–2024.",
+        "zh": "研究结果受所采用的约定影响，且仅限于两个相连的爱荷华州流域；记录期较短、受调控以及流域相连使两个测站无法被视为相互独立的流域重复样本，而瓦佩洛测站缺失2025年峰值也使配对分析限于2005—2024年。"
+      },
+      "domains": [
+        "floods",
+        "catchment_hydrology"
+      ],
+      "methods": [],
+      "updated_at": "2026-12-18T07:30:13+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-22541-essoar-15014281-v1_76a861430da5",
+      "title": "An LLM-Driven Agent-Based Modeling Framework for Simulating Farmer BMP Adoption and Total Nitrogen Reduction in the Susquehanna River Basin",
+      "type": "preprint",
+      "included_on": "2026-12-18",
+      "date": "2026-12-17",
+      "authors": [
+        "Madan Thapa Chhetri",
+        "Yi-Chen Yang",
+        "Tolulope Akinbobola",
+        "Anil Kumar Chaudhary"
+      ],
+      "authors_total": 4,
+      "venue": null,
+      "url": "https://doi.org/10.22541/essoar.15014281/v1",
+      "doi": "10.22541/essoar.15014281/v1",
+      "summary": {
+        "en": "An LLM-driven agent-based model simulates farmer cover-crop adoption and its watershed-scale total nitrogen reduction in the Susquehanna River Basin.",
+        "zh": "一个由LLM驱动的基于代理的模型模拟萨斯奎哈纳河流域农民对覆盖作物的采用及其流域尺度的总氮削减。"
+      },
+      "details": {
+        "en": "The study develops synthetic farmer agents informed by interview and survey data, uses LLM reasoning to model adoption decisions under financial incentives and social influence, couples the agents with a process-based water-quality model, and compares outcomes with a traditional probability-driven ABM.",
+        "zh": "该研究开发了由访谈和调查数据提供信息的合成农民代理，利用LLM推理模拟金融激励和社会影响下的采用决策，将这些代理与基于过程的水质模型耦合，并将结果与传统的概率驱动ABM进行比较。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "multi_agent"
+      ],
+      "updated_at": "2026-12-18T07:30:13+00:00"
+    },
     {
       "id": "SRC_DOI_10-31223-x5qz6v_eef2237197c6",
       "title": "HydroTutor: An On-Device Multi-Agent System for Multimodal Hydrology Education",
@@ -638,7 +768,7 @@
         "Dan Lu"
       ],
       "authors_total": 4,
-      "venue": "Environmental Modelling &amp; Software",
+      "venue": "Environmental Modelling & Software",
       "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
       "doi": "10.1016/j.envsoft.2026.107253",
       "summary": {
@@ -653,7 +783,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-12-17T07:30:06+00:00"
+      "updated_at": "2026-12-18T07:30:13+00:00"
     },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
