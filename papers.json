@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T07:30:13+00:00",
+  "generated_at": "2026-12-19T07:30:27+00:00",
   "count": 260,
   "papers": [
     {
@@ -108,8 +108,8 @@
         "Tolulope Akinbobola",
         "Anil Kumar Chaudhary"
       ],
-      "authors_total": 4,
-      "venue": null,
+      "authors_total": 5,
+      "venue": "ESS Open Archive",
       "url": "https://doi.org/10.22541/essoar.15014281/v1",
       "doi": "10.22541/essoar.15014281/v1",
       "summary": {
@@ -131,7 +131,7 @@
         "agents_tool_use",
         "multi_agent"
       ],
-      "updated_at": "2026-12-18T07:30:13+00:00"
+      "updated_at": "2026-12-19T07:30:27+00:00"
     },
     {
       "id": "SRC_DOI_10-31223-x5qz6v_eef2237197c6",
@@ -980,14 +980,14 @@
         "zh": "该研究分析了2010–2025年间沙特147个省中报告的3867起洪水事件，手动验证了一个样本，并考察了区域集中度、降雨频率和报道效应。研究得出结论：报告的洪水集中度主要与降雨有关，而报告数量的增加反映的是网络新闻增长，而不是洪水增加。"
       },
       "limitations": {
-        "en": null,
-        "zh": null
+        "en": "The study is limited by Groundsource’s imperfect and incomplete reporting-based record, including false or unverifiable and sometimes mislocated episodes, poor pre-2010 coverage, lack of source and severity information, and inability to separate flood occurrence from reporting, as well as by static exposure estimates and boundaries, incomplete dam records, and sparse point-rainfall observations.",
+        "zh": "本研究受到 Groundsource 报告型记录不完善且不完整的限制，包括存在错误、无法核实或位置偏差的事件、2010 年以前覆盖不足、缺乏来源和灾情严重程度信息以及无法将洪水发生与报告过程区分开来；此外还受到静态暴露估计和行政边界、不完整的水坝记录以及稀疏点位降雨观测的限制。"
       },
       "domains": [
         "floods"
       ],
       "methods": [],
-      "updated_at": "2026-11-20T07:30:03+00:00"
+      "updated_at": "2026-12-19T07:30:27+00:00"
     },
     {
       "id": "SRC_DOI_10-1080-17538947-2026-2761704_ddc68c088619",
