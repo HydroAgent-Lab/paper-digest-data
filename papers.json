@@ -1,8 +1,82 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T07:30:27+00:00",
-  "count": 260,
+  "generated_at": "2026-12-20T07:30:26+00:00",
+  "count": 262,
   "papers": [
+    {
+      "id": "SRC_DOI_10-31223-x5183m_5bae6873ceaa",
+      "title": "HydroMCP: Reusable Hydrologic Data Access and Tool Usage for Agentic Modelling",
+      "type": "preprint",
+      "included_on": "2026-12-20",
+      "date": "2026-12-18",
+      "authors": [
+        "Moiyyad Sufi",
+        "Carlos Erazo",
+        "Yusuf Sermet",
+        "İbrahim Demir"
+      ],
+      "authors_total": 4,
+      "venue": "EarthArXiv (California Digital Library)",
+      "url": "https://doi.org/10.31223/x5183m",
+      "doi": "10.31223/x5183m",
+      "summary": {
+        "en": "HydroMCP evaluates MCP-enabled LLM agents on reproducing numerical results from published hydrological analyses using external data and computational tools.",
+        "zh": "HydroMCP 评估启用 MCP 的 LLM 代理使用外部数据和计算工具复现已发表水文分析中数值结果的能力。"
+      },
+      "details": {
+        "en": "The preprint evaluates five LLMs across three agent harnesses and 225 runs, with computational evidence required for scoring. It reports accuracy differences across model and harness configurations.",
+        "zh": "该预印本在三种代理框架和 225 次运行中评估了五个 LLM，并要求提供计算证据进行评分。报告了不同模型和代理框架配置之间的准确率差异。"
+      },
+      "limitations": {
+        "en": "The study acknowledges that its benchmark cannot isolate MCP’s contribution from direct library access or alternative interfaces, distinguish recalled from independently computed results, or fully establish methodological validity; its evidence-based scoring can penalize numerically correct answers whose outputs follow unrecognized pathways, and its findings are constrained by case-, model-, and harness-related confounding, incomplete analytical-tool coverage, and changing upstream-service dependencies.",
+        "zh": "该研究承认，其基准测试无法将 MCP 的贡献与直接使用库或其他工具接口区分开来，无法辨别结果是回忆所得还是独立计算所得，也无法充分确立方法学有效性；基于证据的评分可能会降低那些输出未通过认可路径返回但数值正确的答案的得分，且研究结论受到案例、模型和代理框架混杂因素、分析工具覆盖不完整以及上游服务不断变化的限制。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-20T07:30:26+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25399099_044edf3b9301",
+      "title": "HydroMCP: A Model Context Protocol server for hydrologic data access and analysis",
+      "type": "published",
+      "included_on": "2026-12-20",
+      "date": "2026-12-18",
+      "authors": [
+        "Moiyyad Sufi",
+        "Carlos Erazo Ramirez",
+        "Yusuf Sermet",
+        "İbrahim Demir"
+      ],
+      "authors_total": 4,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.25399099",
+      "doi": "10.5281/zenodo.25399099",
+      "summary": {
+        "en": "HydroMCP provides an MCP server that enables language-model agents to retrieve, process, analyze, and visualize hydrologic data, with agent-harness evaluations across five case studies.",
+        "zh": "HydroMCP 提供了一个 MCP 服务器，使语言模型代理能够检索、处理、分析和可视化水文数据，并在五个案例研究中进行了代理工具评估。"
+      },
+      "details": {
+        "en": "The work presents a server-side workspace and asynchronous-computation architecture for agentic hydrologic data access and analysis, implemented with HydroLang and evaluated using ReAct, deepagent, and plan-and-execute harnesses.",
+        "zh": "该工作提出了一种面向代理的水文数据访问与分析的服务器端工作区和异步计算架构，使用 HydroLang 实现，并采用 ReAct、deepagent 以及 plan-and-execute 工具进行评估。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-20T07:30:26+00:00"
+    },
     {
       "id": "SRC_DOI_10-1016-j-jhydrol-2026-137021_c9f0065a1ff1",
       "title": "Leveraging online media and large language models to address flood depth observation scarcity in urban flood modelling",
