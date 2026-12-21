@@ -1,8 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T07:30:26+00:00",
-  "count": 262,
+  "generated_at": "2026-12-21T07:30:11+00:00",
+  "count": 263,
   "papers": [
+    {
+      "id": "SRC_DOI_10-31223-x5nv7k_285b4b9ece47",
+      "title": "HydroClaw: A Method Hypergraph for Reproducible Hydrological Research with Language-Model Agents",
+      "type": "preprint",
+      "included_on": "2026-12-21",
+      "date": "2026-12-19",
+      "authors": [
+        "Carlos Erazo",
+        "İbrahim Demir"
+      ],
+      "authors_total": 2,
+      "venue": "EarthArXiv (California Digital Library)",
+      "url": "https://doi.org/10.31223/x5nv7k",
+      "doi": "10.31223/x5nv7k",
+      "summary": {
+        "en": "HydroClaw is a reproducible hydrological research workspace that combines language-model agents with a typed method hypergraph, deterministic planning, executable methods, caching, and provenance tracking.",
+        "zh": "HydroClaw 是一个可复现的水文学研究工作空间，将语言模型代理与类型化方法超图、确定性规划、可执行方法、缓存和溯源跟踪相结合。"
+      },
+      "details": {
+        "en": "The preprint evaluates the system in a compound coastal flooding study and a replication of a Bulletin 17C flood-frequency analysis at 30 Maine streamgages, showing agreement across agents and low differences in flood quantiles.",
+        "zh": "该预印本在一项复合型沿海洪水研究以及对 30 个缅因州河流测站开展的 Bulletin 17C 洪水频率分析复现中评估了该系统，结果显示各代理之间具有一致性，洪水分位数差异较小。"
+      },
+      "limitations": {
+        "en": "The study is limited by incomplete and unevenly verified method coverage, implementation-dependent handling of conventions, single-run case-study designs that cannot quantify run-to-run variability, confounded token-reduction comparisons, evaluations of NextGen and PyGEM restricted to planning and initialization, and a bounded planner whose path choices depend on available implementations, datasets, and input-binding order.",
+        "zh": "本研究的局限包括方法覆盖不完整且验证程度不均、部分约定依赖具体实现处理、案例研究每种配置仅运行一次因而无法量化运行间变异、令牌削减比较受到混杂因素影响、对 NextGen 和 PyGEM 的评估仅限于规划与初始化，以及规划器采用有界搜索导致路径选择受可用实现、数据集和输入绑定顺序影响。"
+      },
+      "domains": [
+        "floods",
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "rag_knowledge_graphs"
+      ],
+      "updated_at": "2026-12-21T07:30:11+00:00"
+    },
     {
       "id": "SRC_DOI_10-31223-x5183m_5bae6873ceaa",
       "title": "HydroMCP: Reusable Hydrologic Data Access and Tool Usage for Agentic Modelling",
@@ -183,7 +219,7 @@
         "Anil Kumar Chaudhary"
       ],
       "authors_total": 5,
-      "venue": "ESS Open Archive",
+      "venue": null,
       "url": "https://doi.org/10.22541/essoar.15014281/v1",
       "doi": "10.22541/essoar.15014281/v1",
       "summary": {
@@ -205,7 +241,7 @@
         "agents_tool_use",
         "multi_agent"
       ],
-      "updated_at": "2026-12-19T07:30:27+00:00"
+      "updated_at": "2026-12-21T07:30:11+00:00"
     },
     {
       "id": "SRC_DOI_10-31223-x5qz6v_eef2237197c6",
@@ -9220,28 +9256,28 @@
     }
   ],
   "highlights": {
-    "week_start": "2026-12-14",
-    "updated_at": "2026-12-14T07:10:27+00:00",
+    "week_start": "2026-12-21",
+    "updated_at": "2026-12-21T07:10:27+00:00",
     "papers": [
       {
         "id": "SRC_ARXIV_2611-32046_1f7e1c213bb6",
         "why_it_matters": {
-          "en": "It integrates two LLM agents with multi-source meteorological warnings and engineering expertise for real-time urban drainage control. In simulations of a combined-sewer catchment across 10 real rainfall events, it reports 69.1–90.6% lower aggregated flood and overflow volumes than rule-based control.",
-          "zh": "该研究将两个大语言模型智能体与多源气象预警和工程知识结合，用于城市排水系统实时控制。在一个合流制排水流域的10场真实降雨事件模拟中，相比基于规则的控制方法，聚合洪涝与溢流量降低了69.1%–90.6%。"
+          "en": "This study connects multi-source meteorological warnings with real-time control of urban drainage systems through two coupled LLM agents, directly addressing sparse in-network sensing. In simulations of 10 real rainfall events, it reduced aggregated flood and sewer-overflow volumes by 69.1–90.6% versus rule-based control, providing concrete evidence for an LLM-assisted water-management application.",
+          "zh": "该研究通过两个协同的大语言模型智能体，将多源气象预警接入城市排水系统实时控制，直接应对管网内部传感器稀缺问题。在涵盖10场真实降雨事件的模拟中，相较基于规则的控制，累计洪涝和溢流量减少了69.1%–90.6%，为大语言模型辅助水管理提供了具体证据。"
         }
       },
       {
         "id": "SRC_ARXIV_2612-01303_fee213013973",
         "why_it_matters": {
-          "en": "It tackles groundwater modeling by training a small language model to write two-dimensional steady Darcy-flow solvers from natural-language problems, using programmatically generated and numerically verified data. Qwen3-8B achieved 99.7±0.3% accuracy on in-distribution tests and 99.8±0.3% on held-out combinations; minimal-pair training also improved its handling of changed physical conditions.",
-          "zh": "该研究通过程序生成和数值验证的数据，训练小型语言模型根据自然语言问题编写二维稳态达西流求解器，直接服务于地下水模拟。Qwen3-8B在分布内测试中的准确率为99.7±0.3%，在未见组合测试中为99.8±0.3%；加入最小对立样本训练后，模型对物理条件变化的处理也有所改善。"
+          "en": "It tackles a central reliability problem in LLM-generated groundwater models: code that runs may still solve the wrong numerical problem. Training on programmatically generated and verified 2D Darcy-flow solvers enabled Qwen3-8B to pass 99.7% of in-distribution and 99.8% of held-out-combination tests, while paraphrases and minimal pairs improved its handling of changed physical facts from 45% to 87%.",
+          "zh": "该研究针对大语言模型生成地下水模型的核心可靠性问题：代码能够运行并不代表数值问题求解正确。利用程序生成并验证的二维达西流求解器进行训练后，Qwen3-8B在同分布测试和未见组合测试中的通过率分别达到99.7%和99.8%；加入释义及最小对比样本后，模型对物理条件变化的正确处理率由45%提高到87%。"
         }
       },
       {
         "id": "SRC_DOI_10-1021-acs-est-6c09725_2776fb045c27",
         "why_it_matters": {
-          "en": "It applies an auditable LLM agent to transformation-product prediction in oxidative water treatment. On 231 parent-disjoint reactions, TP-Agent achieved 78.8% strict Top-5 accuracy versus 65.8% for a bare LLM, while executable graph edits produced inspectable structural records for 92.7% of 1,095 candidates; retrieval supplied most of the accuracy gain.",
-          "zh": "该研究将可审计的大语言模型智能体用于氧化水处理中的污染物转化产物预测。在231个母体分离反应上，TP-Agent的严格Top-5准确率为78.8%，高于裸大语言模型的65.8%；可执行的图结构编辑还为1095个候选物中的92.7%生成了可检查的结构记录，但准确率提升主要来自检索模块。"
+          "en": "TP-Agent applies an LLM to a concrete water-treatment task: ranking transformation-product candidates formed during oxidative treatment. On 231 parent-disjoint reactions, it reached 78.8% strict Top-5 accuracy, versus 65.8% for a bare LLM and 76.2% for RAG, while executable atom/bond edits provided inspectable structural records for 92.7% of candidates. This can support HRMS follow-up with traceable outputs, although the abstract notes that structural linkage does not establish mechanistic validity.",
+          "zh": "TP-Agent将大语言模型用于具体的水处理任务：对氧化处理过程中形成的污染物转化产物候选物进行排序。在231个母体分离反应上，其严格Top-5准确率达到78.8%，高于裸模型的65.8%和RAG的76.2%；可执行的原子/键编辑还为92.7%的候选物提供了可检查的结构记录。这有助于为高分辨率质谱后续分析提供可追溯结果，但摘要也明确指出，结构关联并不等同于机理有效性。"
         }
       }
     ]
