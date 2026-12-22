@@ -1,8 +1,67 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:30:11+00:00",
-  "count": 263,
+  "generated_at": "2026-12-22T07:30:16+00:00",
+  "count": 265,
   "papers": [
+    {
+      "id": "SRC_ARXIV_2612-33386_0bfdeaa59b75",
+      "title": "Subsurface Model Programming: How a Language Model Relates Reservoir Heterogeneity to Well Responses",
+      "type": "preprint",
+      "included_on": "2026-12-22",
+      "date": "2026-12-20",
+      "authors": [
+        "Yanchen Song"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.33386",
+      "doi": null,
+      "summary": {
+        "en": "A compact open-weight LLM is evaluated on heterogeneous reservoir waterflood tasks, where it interprets flow structure and production targets to make permeability and porosity edits.",
+        "zh": "在异质性储层注水任务中评估一种紧凑型开放权重LLM，该模型解读流动结构和产量目标，以进行渗透率和孔隙度修改。"
+      },
+      "details": {
+        "en": "The preprint tests whether an LLM relates reservoir heterogeneity to well responses. It evaluates flow-corridor identification, early versus late breakthrough decisions, pressure and water-cut cue separation, and hidden-state interventions using the SPE10 waterflood benchmark and OPM Flow verification.",
+        "zh": "该预印本测试LLM是否能够将储层非均质性与井响应联系起来。它使用SPE10注水基准和OPM Flow验证，评估流动通道识别、早期与晚期水突破决策、压力与含水率线索分离，以及隐藏状态干预。"
+      },
+      "limitations": {
+        "en": "The study is limited to a two-dimensional, single-layer 13×9 SPE10 two-phase waterflood with fixed rates, achieves only semi-quantitative multiplier accuracy without simulator feedback, and provides an incomplete circuit-level characterization of the model’s internal computations.",
+        "zh": "该研究局限于固定注采速率的二维单层13×9 SPE10两相水驱模型，在没有模拟器反馈时只能实现半定量的倍数精度，并且对模型内部计算的电路级表征尚不完整。"
+      },
+      "domains": [
+        "water_resources_reservoirs"
+      ],
+      "methods": [
+        "benchmarks",
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-12-22T07:30:16+00:00"
+    },
+    {
+      "id": "SRC_URL_https-www-sciencedirect-com-science-article-pii_f26bc4f0299b",
+      "title": "Intelligent mining of reservoir flood control optimized operation rules based on large language model",
+      "type": "published",
+      "included_on": "2026-12-22",
+      "date": null,
+      "authors": [],
+      "authors_total": 0,
+      "venue": "Journal of Hydrology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022169426020603?dgcid=rss_sd_all",
+      "doi": null,
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-22T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-31223-x5nv7k_285b4b9ece47",
       "title": "HydroClaw: A Method Hypergraph for Reproducible Hydrological Research with Language-Model Agents",
