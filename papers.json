@@ -1,8 +1,73 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:30:16+00:00",
-  "count": 265,
+  "generated_at": "2026-12-23T07:30:26+00:00",
+  "count": 267,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1021-acs-est-6c12072-s001_c1ec21880d20",
+      "title": "WaterSeek: Large-Language-Model-Enabled Knowledge Mining for Data-Driven Electrochemical Water Treatment",
+      "type": "published",
+      "included_on": "2026-12-23",
+      "date": null,
+      "authors": [],
+      "authors_total": 0,
+      "venue": null,
+      "url": "https://doi.org/10.1021/acs.est.6c12072.s001",
+      "doi": "10.1021/acs.est.6c12072.s001",
+      "summary": {
+        "en": "A large-language-model-enabled knowledge-mining study for data-driven electrochemical water treatment.",
+        "zh": "一项由大语言模型支持的、面向数据驱动电化学水处理的知识挖掘研究。"
+      },
+      "details": {
+        "en": "The supplied record identifies supplemental information for a study on WaterSeek and LLM-enabled knowledge mining in electrochemical water treatment.",
+        "zh": "所提供的记录标识了关于 WaterSeek 以及电化学水处理中由 LLM 支持的知识挖掘研究的补充信息。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [],
+      "updated_at": "2026-12-23T07:30:26+00:00"
+    },
+    {
+      "id": "SRC_ARXIV_2612-34530_d3eef2472105",
+      "title": "Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning",
+      "type": "preprint",
+      "included_on": "2026-12-23",
+      "date": "2026-12-21",
+      "authors": [
+        "Oriol Alàs",
+        "Ian Palacín",
+        "Lluís Echeverria",
+        "María del Carmen Ramírez-Trujillo"
+      ],
+      "authors_total": 6,
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.34530",
+      "doi": null,
+      "summary": {
+        "en": "The work develops and evaluates resource-efficient, domain-specialized LLM coding agents for EPANET water distribution network modeling.",
+        "zh": "该工作开发并评估了用于 EPANET 供水管网建模的资源高效、领域专用 LLM 编码代理。"
+      },
+      "details": {
+        "en": "It generates synthetic natural-language/code training pairs, fine-tunes six open-weight Qwen2.5-Coder models, and evaluates the resulting EPANET-Coder models against general-purpose and code-generation LLMs across coding scenarios.",
+        "zh": "该工作生成合成的自然语言/代码训练对，对六个开放权重的 Qwen2.5-Coder 模型进行微调，并在各种编码场景中，将生成的 EPANET-Coder 模型与通用 LLM 和代码生成 LLM 进行评估。"
+      },
+      "limitations": {
+        "en": "The study is limited by persistent API misuse and simulation difficulties in the generated code, as well as the limited size and coverage of its human-curated test set, which may not capture the full diversity of EPyT methods.",
+        "zh": "该研究的局限在于生成代码中仍存在持续的 API 误用和仿真困难，且人工整理的测试集规模和覆盖范围有限，可能无法涵盖 EPyT 方法的全部多样性。"
+      },
+      "domains": [
+        "urban_water"
+      ],
+      "methods": [
+        "fine_tuning_domain_models"
+      ],
+      "updated_at": "2026-12-23T07:30:26+00:00"
+    },
     {
       "id": "SRC_ARXIV_2612-33386_0bfdeaa59b75",
       "title": "Subsurface Model Programming: How a Language Model Relates Reservoir Heterogeneity to Well Responses",
@@ -424,12 +489,12 @@
       "url": "https://arxiv.org/abs/2612.21545v1",
       "doi": null,
       "summary": {
-        "en": "A retrieval-augmented multi-agent framework generates wastewater-treatment digital twins and supports simulation, anomaly diagnosis, corrective control, and multi-objective operational optimization.",
-        "zh": "一种检索增强的多智能体框架生成废水处理数字孪生体，并支持仿真、异常诊断、纠正控制和多目标运行优化。"
+        "en": "A multi-agent LLM framework combines mechanistic wastewater process models, retrieved engineering knowledge, and executable skills to support adaptive plant operation and optimize compliance, energy use, and emissions.",
+        "zh": "一种多智能体 LLM 框架结合机理性废水处理过程模型、检索到的工程知识和可执行技能，以支持自适应工厂运行，并优化合规性、能源使用和排放。"
       },
       "details": {
-        "en": "The preprint combines mechanistic wastewater-process models, an engineering knowledge base, domain-specialized agents, and operational tools to diagnose disturbances and optimize treatment performance, energy use, and greenhouse-gas emissions under human oversight.",
-        "zh": "该预印本结合了机理性废水处理过程模型、工程知识库、领域专用智能体和运行工具，在人工监督下诊断扰动，并优化处理性能、能源使用和温室气体排放。"
+        "en": "The preprint presents a workflow that generates and calibrates plant-specific mechanistic digital twins, diagnoses disturbances, evaluates operational interventions through simulation, and optimizes wastewater treatment strategies at two full-scale plants. Reported outcomes include reduced simulated ammonium and lower electricity consumption and greenhouse gas emissions while maintaining effluent compliance.",
+        "zh": "该预印本介绍了一种工作流程，可生成并校准特定于工厂的机理性数字孪生体，诊断扰动，通过仿真评估运行干预措施，并在两个全规模工厂优化废水处理策略。报告结果包括在保持出水合规性的同时，降低模拟铵浓度以及电力消耗和温室气体排放。"
       },
       "limitations": {
         "en": "The study is a proof of concept based on historical observations and simulated interventions, so transferability across treatment configurations, disturbances, and operating regimes remains unestablished; accuracy depends on data quality and model reliability, the staged optimization does not guarantee a global optimum, and task flexibility is limited by the available tools, skills, and diagnostic guidance.",
@@ -441,9 +506,9 @@
       ],
       "methods": [
         "multi_agent",
-        "rag_knowledge_graphs"
+        "agents_tool_use"
       ],
-      "updated_at": "2026-12-16T07:30:00+00:00"
+      "updated_at": "2026-12-23T07:30:26+00:00"
     },
     {
       "id": "SRC_DOI_10-5281-zenodo-25178646_e7b7b0b7e66f",
