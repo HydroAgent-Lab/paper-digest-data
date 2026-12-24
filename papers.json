@@ -1,8 +1,44 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:30:26+00:00",
-  "count": 267,
+  "generated_at": "2026-12-24T07:30:16+00:00",
+  "count": 268,
   "papers": [
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25536308_fbc6ac676c95",
+      "title": "A Multimodal Question-Answering Chatbot for Coastal Flood Risk Monitoring and Decision Support",
+      "type": "published",
+      "included_on": "2026-12-24",
+      "date": "2026-12-07",
+      "authors": [
+        "Pereira, Eduardo S.",
+        "Somoza, Regla D. L. C. D.",
+        "Santos, Leonardo B. L.",
+        "Santiago Júnior, Valdivino Alexandre de"
+      ],
+      "authors_total": 4,
+      "venue": null,
+      "url": "https://zenodo.org/records/25536308",
+      "doi": "10.5281/zenodo.25536308",
+      "summary": {
+        "en": "A proof-of-concept multimodal chatbot for monitoring compound coastal flooding and generating grounded decision-support reports.",
+        "zh": "用于监测复合型沿海洪涝并生成有依据的决策支持报告的多模态聊天机器人概念验证。"
+      },
+      "details": {
+        "en": "The system retrieves Sentinel-2 imagery, creates binary water masks, and supplies the visual evidence and contextual text to GPT-4o-mini for flood-related question answering and interpretable situation reporting in São Sebastião, Brazil.",
+        "zh": "该系统检索 Sentinel-2 影像，创建二元水体掩膜，并将视觉证据和上下文文本提供给 GPT-4o-mini，用于巴西 São Sebastião 的洪涝相关问答和可解释的态势报告。"
+      },
+      "limitations": {
+        "en": "As a proof of concept, the study evaluates an unsupervised k-means/Band-08 baseline only in a coastal, water-rich case study, so its performance and error modes may differ in land-dominated settings and should not be extrapolated to large terrestrial grids without additional validation and likely methodological adaptation.",
+        "zh": "作为概念验证，本研究仅在水域占比较高的沿海案例中评估了无监督的 k-means/Band-08 基线，因此其性能和误差模式在陆地主导的环境中可能不同，不应在缺乏额外验证及可能的方法适配的情况下直接外推到大范围陆地区域。"
+      },
+      "domains": [
+        "floods"
+      ],
+      "methods": [
+        "multimodal"
+      ],
+      "updated_at": "2026-12-24T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c12072-s001_c1ec21880d20",
       "title": "WaterSeek: Large-Language-Model-Enabled Knowledge Mining for Data-Driven Electrochemical Water Treatment",
@@ -4190,8 +4226,8 @@
         "zh": "该研究将洪水掩膜地理定位和经过微调的视觉语言模型应用于旧金山的社交媒体图像，将所得的洪水灾后信息与机构报告进行比较，并考察社会不均衡的可见性。"
       },
       "limitations": {
-        "en": null,
-        "zh": null
+        "en": "The study is limited by social-media geographic bias that may under-monitor rural and older populations, privacy risks from identifiable faces requiring anonymization, visual-localization challenges in extreme darkness, and rationale outputs that may be incomplete or unsupported in complex scenes and therefore require human verification.",
+        "zh": "该研究的局限包括社交媒体的地理偏差可能导致农村地区和老年人群监测不足、包含可识别人脸的图像带来的隐私风险及匿名化需求、极端黑暗条件下的视觉定位困难，以及复杂场景中的解释可能不完整或缺乏支持而需要人工核验。"
       },
       "domains": [
         "floods",
@@ -4201,7 +4237,7 @@
         "fine_tuning_domain_models",
         "multimodal"
       ],
-      "updated_at": "2026-11-19T07:48:03+00:00"
+      "updated_at": "2026-12-24T07:30:16+00:00"
     },
     {
       "id": "SRC_DOI_10-3390-w18182240_2a74f2b3f90a",
