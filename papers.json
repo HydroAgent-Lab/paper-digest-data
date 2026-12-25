@@ -1,8 +1,72 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:30:16+00:00",
-  "count": 268,
+  "generated_at": "2026-12-25T07:30:16+00:00",
+  "count": 270,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1061-jmenea-meeng-7838_9ca29251ccd5",
+      "title": "BIM-Integrated Multimodal LLM Agents for Climate Resilience Management in Hydropower Engineering",
+      "type": "published",
+      "included_on": "2026-12-25",
+      "date": "2026-12-23",
+      "authors": [
+        "Shihang Zhang",
+        "Sherong Zhang",
+        "Chen Zhu",
+        "Chao Wang"
+      ],
+      "authors_total": 7,
+      "venue": "Journal of Management in Engineering",
+      "url": "https://doi.org/10.1061/jmenea.meeng-7838",
+      "doi": "10.1061/jmenea.meeng-7838",
+      "summary": {
+        "en": "A BIM-integrated framework uses multimodal LLM agents to interpret engineering evidence and manage climate-resilience information for hydropower projects.",
+        "zh": "一种集成BIM的框架使用多模态LLM智能体解读工程证据，并管理水电项目的气候韧性信息。"
+      },
+      "details": {
+        "en": "The paper integrates BIM, IFC, and multimodal LLM agents for traceable resilience information management. It evaluates engineering information-processing and resilience-management tasks across five foundation models and demonstrates IFC-compatible resilience records in a pumped-storage hydropower project.",
+        "zh": "该论文集成BIM、IFC和多模态LLM智能体，实现可追溯的韧性信息管理。论文评估了五种基础模型在工程信息处理和韧性管理任务中的表现，并在一个抽水蓄能水电项目中展示了兼容IFC的韧性记录。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_resources_reservoirs"
+      ],
+      "methods": [
+        "multimodal",
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-12-25T07:30:16+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25591102_630e37455089",
+      "title": "A harness and verifier-based benchmark for large language model agents in process-based hydrological modeling",
+      "type": "published",
+      "included_on": "2026-12-25",
+      "date": "2026-12-24",
+      "authors": [
+        "Li, Ziwei"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/25591102",
+      "doi": "10.5281/zenodo.25591102",
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-25T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-25536308_fbc6ac676c95",
       "title": "A Multimodal Question-Answering Chatbot for Coastal Flood Risk Monitoring and Decision Support",
