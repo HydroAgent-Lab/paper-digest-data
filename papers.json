@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T07:30:16+00:00",
-  "count": 270,
+  "generated_at": "2026-12-26T07:30:16+00:00",
+  "count": 271,
   "papers": [
+    {
+      "id": "SRC_DOI_10-32604-cmc-2026-081652_74600108df5f",
+      "title": "Knowledge Graph-Driven Training Data Construction for Urban Flood-Traffic Scenario Generation Using Small Language Models",
+      "type": "published",
+      "included_on": "2026-12-26",
+      "date": "2026-01-01",
+      "authors": [
+        "Geunhwi Park",
+        "Juneyoung Park",
+        "Chunjoo Yoon",
+        "Jaehong Park"
+      ],
+      "authors_total": 4,
+      "venue": "Computers, Materials &amp; Continua",
+      "url": "https://doi.org/10.32604/cmc.2026.081652",
+      "doi": "10.32604/cmc.2026.081652",
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": "The study is limited by its single-city focus, the confounding of architecture and model scale in the Flan-T5–Qwen comparison, the small 78-sample test set, the KG Fact Consistency metric’s ceiling and inability to detect certain fabrications or contextual misplacements, and reliance on automated metrics without human expert assessment.",
+        "zh": "该研究的局限性包括仅聚焦单一城市、Flan-T5与Qwen比较中模型架构和规模相互混杂、78个样本的测试集规模较小、KG事实一致性指标存在上限且无法检测某些事实编造或语境错置，以及仅依赖自动化指标而缺乏领域专家评估。"
+      },
+      "updated_at": "2026-12-26T07:30:16+00:00"
+    },
     {
       "id": "SRC_DOI_10-1061-jmenea-meeng-7838_9ca29251ccd5",
       "title": "BIM-Integrated Multimodal LLM Agents for Climate Resilience Management in Hydropower Engineering",
@@ -47,12 +77,13 @@
       "included_on": "2026-12-25",
       "date": "2026-12-24",
       "authors": [
+        "Ziwei Li",
         "Li, Ziwei"
       ],
-      "authors_total": 1,
-      "venue": null,
-      "url": "https://zenodo.org/records/25591102",
-      "doi": "10.5281/zenodo.25591102",
+      "authors_total": 2,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.25591101",
+      "doi": "10.5281/zenodo.25591101",
       "summary": {
         "en": null,
         "zh": null
@@ -65,7 +96,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-12-25T07:30:16+00:00"
+      "updated_at": "2026-12-26T07:30:16+00:00"
     },
     {
       "id": "SRC_DOI_10-5281-zenodo-25536308_fbc6ac676c95",
