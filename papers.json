@@ -1,8 +1,177 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:30:16+00:00",
-  "count": 273,
+  "generated_at": "2026-12-29T07:30:27+00:00",
+  "count": 278,
   "papers": [
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25685664_6872bad8ee46",
+      "title": "When Does a Neighboring Gauge Help? A Matched Transfer Audit of Daily Streamflow on Four U.S. Rivers",
+      "type": "published",
+      "included_on": "2026-12-29",
+      "date": "2026-12-27",
+      "authors": [
+        "Baixin Ran"
+      ],
+      "authors_total": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.25685664",
+      "doi": "10.5281/zenodo.25685664",
+      "summary": {
+        "en": "An exploratory audit evaluates whether neighboring river gauges improve daily streamflow prediction across four U.S. rivers, comparing upstream and downstream information with tree and ridge models.",
+        "zh": "一项探索性审计评估了相邻河流测站是否能提高四条美国河流的日流量预测，并使用树模型和岭模型比较上游与下游信息。"
+      },
+      "details": {
+        "en": "The report analyzes 16 USGS stations on the Delaware, Susquehanna, Potomac, and James Rivers. It evaluates transfer of lagged gauge information using Extra Trees and ridge models, with mean absolute log error as the main metric, and reports sensitivity analyses, data limitations, code, and aggregate files.",
+        "zh": "该报告分析了特拉华河、萨斯奎汉纳河、波托马克河和詹姆斯河上的16个USGS测站。报告使用Extra Trees和岭模型评估滞后测站信息的迁移，以平均绝对对数误差作为主要指标，并报告了敏感性分析、数据局限性、代码和汇总文件。"
+      },
+      "limitations": {
+        "en": "The study is limited to four U.S. mainstem rivers and a finalized historical archive, so it cannot reproduce operational data availability or support population-level uncertainty claims; its log-error metric does not assess flood peaks in physical units, and it omits routing times and precipitation.",
+        "zh": "该研究仅限于四条美国干流河流和一个已定稿的历史档案，因此无法再现实际运行中的数据可用性，也不能支持总体层面的不确定性结论；其对数误差指标无法评估物理单位下的洪峰表现，且分析未纳入汇流时间和降水信息。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-29T07:30:27+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25673742_3a3c51bfbb10",
+      "title": "Data and code for \"Which US wells react to distant earthquakes? A list chosen on eleven earthquakes and tested on ten others\"",
+      "type": "published",
+      "included_on": "2026-12-29",
+      "date": "2026-12-27",
+      "authors": [
+        "Charlie Dalton"
+      ],
+      "authors_total": 1,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.25673742",
+      "doi": "10.5281/zenodo.25673742",
+      "summary": {
+        "en": "A groundwater study identifies and tests US wells that respond to distant earthquakes using USGS well records, with LLMs contributing across study design, coding, analysis, visual inspection, and review.",
+        "zh": "一项地下水研究利用 USGS 井记录识别并测试响应远距离地震的美国水井，其中 LLM 参与了研究设计、编码、分析、视觉检查和审阅等环节。"
+      },
+      "details": {
+        "en": "The record contains well lists, earthquake-response tables, USGS readings, code, preregistered-style test rules, blind visual checks, and figures. It evaluates response frequency, false-positive controls, validation earthquakes, and depth-related differences between neighboring wells.",
+        "zh": "记录包含水井列表、地震响应表、USGS 读数、代码、预注册式测试规则、盲法视觉检查和图表。研究评估了响应频率、假阳性控制、验证地震，以及相邻水井之间与深度相关的差异。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "groundwater"
+      ],
+      "methods": [],
+      "updated_at": "2026-12-29T07:30:27+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25596473_a263175167dd",
+      "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+      "type": "published",
+      "included_on": "2026-12-29",
+      "date": "2026-12-27",
+      "authors": [
+        "Patrick Ebel",
+        "Oleg Zlydenko",
+        "Amitay Sicherman",
+        "Justin Ginnetti"
+      ],
+      "authors_total": 13,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "url": "https://doi.org/10.5281/zenodo.25596473",
+      "doi": "10.5281/zenodo.25596473",
+      "summary": {
+        "en": "Introduces an agentic, two-stage quality-control pipeline for geospatial in-situ time series, using vision-language model agents to classify anomalies and corroborate decisions with metadata and external tools.",
+        "zh": "介绍了一种面向地理空间原位时间序列的智能体式两阶段质量控制流程，使用视觉语言模型智能体对异常进行分类，并利用元数据和外部工具佐证决策。"
+      },
+      "details": {
+        "en": "The pipeline combines programmatic anomaly detection with zero-shot vision-language agents that inspect diagnostic plots, classify sensor corruptions, physical extremes, and benign fluctuations, and query contextual information. It is evaluated on tide-gauge, river-gauge, and sea-level datasets, with expert-labeled end-to-end results.",
+        "zh": "该流程将程序化异常检测与零样本视觉语言智能体相结合，后者检查诊断图，分类传感器损坏、物理极端值和良性波动，并查询上下文信息。该流程在潮位计、河流测站和海平面数据集上进行评估，并提供由专家标注的端到端结果。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "multimodal"
+      ],
+      "updated_at": "2026-12-29T07:30:27+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-22541-essoar-15015059-v1_8ea5575ab350",
+      "title": "A Reproducible, Open-Source Retrieval-Augmented Generation Tool for Answering South Dakota Water-Resources Questions from Land-Grant Extension Knowledge",
+      "type": "preprint",
+      "included_on": "2026-12-29",
+      "date": "2026-12-28",
+      "authors": [
+        "Nirajan Ghimire",
+        "Sushant Mehan"
+      ],
+      "authors_total": 2,
+      "venue": null,
+      "url": "https://doi.org/10.22541/essoar.15015059/v1",
+      "doi": "10.22541/essoar.15015059/v1",
+      "summary": {
+        "en": "A local RAG system uses language models to answer South Dakota water-resources questions from land-grant extension knowledge.",
+        "zh": "一个本地 RAG 系统利用语言模型回答有关 South Dakota 水资源的问题，知识来源为赠地大学推广知识。"
+      },
+      "details": {
+        "en": "The preprint describes a reproducible, open-source pipeline that scrapes, embeds, retrieves, and generates source-cited answers from water-resource extension documents. It evaluates retrieval depth, model choice, deployment mode, and generation strategy on curated water-management questions, while also supporting document-gap analysis and community content ingestion.",
+        "zh": "该预印本介绍了一个可复现的开源流程，用于抓取、嵌入、检索水资源推广文档，并生成带来源引用的答案。该流程针对经过整理的水管理问题，评估检索深度、模型选择、部署模式和生成策略，同时支持文档缺口分析和社区内容摄取。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "water_resources_reservoirs"
+      ],
+      "methods": [
+        "rag_knowledge_graphs",
+        "benchmarks"
+      ],
+      "updated_at": "2026-12-29T07:30:27+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25473952_cc9fe706fada",
+      "title": "A Formal Core for Catchment Water: A Lean Proof of the Supply and Energy Limits of Fu's Budyko Curve",
+      "type": "preprint",
+      "included_on": "2026-12-29",
+      "date": "2026-12-21",
+      "authors": [
+        "Hart, Justin D."
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/25473952",
+      "doi": "10.5281/zenodo.25473952",
+      "summary": {
+        "en": "A preprint presenting a Lean 4, machine-checked proof of the supply and energy limits, monotonicity, and runoff-related properties of Fu’s Budyko curve for catchment water systems.",
+        "zh": "一篇预印本，介绍了对集水区水系统中 Fu 的 Budyko 曲线的供给和能量限制、单调性及与径流相关性质的 Lean 4 机器检验证明。"
+      },
+      "details": {
+        "en": "The work formalizes classical catchment water-balance and Budyko-curve results in Lean 4. It describes empirical and physical assumptions underlying real-world interpretation and reports that an AI research agent drafted the version and could use a theorem prover for proof search.",
+        "zh": "该工作在 Lean 4 中形式化了经典的集水区水量平衡和 Budyko 曲线结果。它描述了支撑现实世界解释的经验和物理假设，并报告称，一个 AI 研究代理起草了该版本，并能够使用定理证明器进行证明搜索。"
+      },
+      "limitations": {
+        "en": "The study is limited to one Fu curve over the stated parameter range and a discrete-time closed-boundary water balance; it does not establish that real catchments follow the curve, cover other Budyko curves, the limit w → ∞, or monotonicity in w and φ, or estimate w or φ.",
+        "zh": "该研究仅限于规定参数范围内的一条 Fu 曲线和离散时间的封闭边界水量平衡；它未证明真实流域遵循该曲线，也未涵盖其他 Budyko 曲线、w → ∞ 的极限或 w 与 φ 的单调性，且不估计 w 或 φ。"
+      },
+      "domains": [
+        "catchment_hydrology"
+      ],
+      "methods": [
+        "agents_tool_use"
+      ],
+      "updated_at": "2026-12-29T07:30:27+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-25617785_1e5e054ad822",
       "title": "Rain that did not fall: NOAA's global daily gauge analysis since June 2025",
@@ -716,12 +885,12 @@
       "url": "https://zenodo.org/records/25178646",
       "doi": "10.5281/zenodo.25178646",
       "summary": {
-        "en": "A preprint presents a Lean 4, machine-checked proof of the telescoping catchment water balance and a runoff bound, with an AI research agent contributing to the proof artifact and workflow.",
-        "zh": "一篇预印本介绍了流域水量平衡望远镜求和和径流界的 Lean 4 机器检查证明，其中 AI 研究代理参与了证明工件和工作流程。"
+        "en": "A preprint presents a machine-checked Lean 4 proof of the telescoping catchment water balance and runoff bound, with an AI research agent drafting the version and assisting the proof-search workflow.",
+        "zh": "一篇预印本介绍了一个经机器检查的 Lean 4 证明，该证明涉及流域水量平衡的望远镜求和和径流上界，并由一个 AI research agent 起草版本并协助证明搜索工作流。"
       },
       "details": {
-        "en": "The work formalizes storage-change telescoping, the closed-storage runoff identity, and runoff bounds under stated assumptions. It also reports a secondary soil-carbon analysis and describes Lean-kernel verification and sandboxed reruns.",
-        "zh": "该工作形式化了所述假设下的储存变化望远镜求和、封闭储存径流恒等式和径流界。该工作还报告了次要的土壤碳分析，并描述了 Lean 内核验证和沙箱化重跑。"
+        "en": "The work formalizes a catchment storage recursion and proves storage telescoping, closed-storage runoff balance, a runoff upper bound, and a runoff-ratio bound. It also discusses physical assumptions, an example, a negative control, and a separate soil-carbon test.",
+        "zh": "该工作将流域蓄水递推形式化，并证明了蓄水望远镜求和、封闭蓄水径流水量平衡、径流上界和径流比上界。还讨论了物理假设、一个示例、一个负对照实验以及一个独立的土壤碳测试。"
       },
       "limitations": {
         "en": "The study is limited to a discrete-time, closed-boundary water balance, excludes continuous-time settings, uncertain terms, and leakage, transfers, or abstraction, leaves the Budyko bounds unproved, and reports limited power for its soil-carbon test.",
@@ -730,10 +899,8 @@
       "domains": [
         "catchment_hydrology"
       ],
-      "methods": [
-        "agents_tool_use"
-      ],
-      "updated_at": "2026-12-15T07:30:11+00:00"
+      "methods": [],
+      "updated_at": "2026-12-29T07:30:27+00:00"
     },
     {
       "id": "SRC_URL_https-aisel-aisnet-org-icis2026-sustenv-sustenv_fc015026f674",
