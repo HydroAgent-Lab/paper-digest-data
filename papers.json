@@ -1,8 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:30:27+00:00",
-  "count": 278,
+  "generated_at": "2026-12-30T07:30:27+00:00",
+  "count": 279,
   "papers": [
+    {
+      "id": "SRC_URL_https-www-sciencedirect-com-science-article-pii_0c99d3c71649",
+      "title": "Leveraging online media and large language models to address flood depth observation scarcity in urban flood modelling",
+      "type": "published",
+      "included_on": "2026-12-30",
+      "date": null,
+      "authors": [],
+      "authors_total": 0,
+      "venue": "Journal of Hydrology",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022169426021189?dgcid=rss_sd_all",
+      "doi": null,
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-30T07:30:27+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-25685664_6872bad8ee46",
       "title": "When Does a Neighboring Gauge Help? A Matched Transfer Audit of Daily Streamflow on Four U.S. Rivers",
@@ -1361,7 +1386,7 @@
         "Dan Lu"
       ],
       "authors_total": 4,
-      "venue": "Environmental Modelling & Software",
+      "venue": "Environmental Modelling &amp; Software",
       "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
       "doi": "10.1016/j.envsoft.2026.107253",
       "summary": {
@@ -1376,7 +1401,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-12-18T07:30:13+00:00"
+      "updated_at": "2026-12-30T07:30:27+00:00"
     },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
