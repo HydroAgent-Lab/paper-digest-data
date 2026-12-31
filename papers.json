@@ -1,8 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:30:27+00:00",
-  "count": 279,
+  "generated_at": "2026-12-31T07:30:04+00:00",
+  "count": 280,
   "papers": [
+    {
+      "id": "SRC_DOI_10-1016-j-jwpe-2026-111463_2cea4723fdf0",
+      "title": "LLM-WaterPENet: A framework for multimodal aquatic environment prediction and large language model-assisted dynamic water quality assessment",
+      "type": "published",
+      "included_on": "2026-12-31",
+      "date": "2027-02-01",
+      "authors": [
+        "Xiangfeng Bu",
+        "Li Wang",
+        "Zhiyao Zhao",
+        "Jiping Xu"
+      ],
+      "authors_total": 5,
+      "venue": "Journal of Water Process Engineering",
+      "url": "https://doi.org/10.1016/j.jwpe.2026.111463",
+      "doi": "10.1016/j.jwpe.2026.111463",
+      "summary": {
+        "en": null,
+        "zh": null
+      },
+      "details": {
+        "en": null,
+        "zh": null
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "updated_at": "2026-12-31T07:30:04+00:00"
+    },
     {
       "id": "SRC_URL_https-www-sciencedirect-com-science-article-pii_0c99d3c71649",
       "title": "Leveraging online media and large language models to address flood depth observation scarcity in urban flood modelling",
@@ -1386,7 +1416,7 @@
         "Dan Lu"
       ],
       "authors_total": 4,
-      "venue": "Environmental Modelling &amp; Software",
+      "venue": "Environmental Modelling & Software",
       "url": "https://doi.org/10.1016/j.envsoft.2026.107253",
       "doi": "10.1016/j.envsoft.2026.107253",
       "summary": {
@@ -1401,7 +1431,7 @@
         "en": null,
         "zh": null
       },
-      "updated_at": "2026-12-30T07:30:27+00:00"
+      "updated_at": "2026-12-31T07:30:04+00:00"
     },
     {
       "id": "SRC_DOI_10-1021-acs-est-6c09725-s002_e60830899c7e",
