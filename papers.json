@@ -1,8 +1,76 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:30:04+00:00",
-  "count": 280,
+  "generated_at": "2027-01-01T07:30:10+00:00",
+  "count": 282,
   "papers": [
+    {
+      "id": "SRC_DOI_10-5281-zenodo-25837156_55a298ad4599",
+      "title": "Wetland comparisons: records, composition and survey power",
+      "type": "preprint",
+      "included_on": "2027-01-01",
+      "date": "2026-12-31",
+      "authors": [
+        "Rogers, Adam Anthony"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://zenodo.org/records/25837156",
+      "doi": "10.5281/zenodo.25837156",
+      "summary": {
+        "en": "A preprint studying how wetland sampling weights and class-composition changes affect regional comparisons and survey power, with ChatGPT assisting the research workflow.",
+        "zh": "一项预印本研究湿地抽样权重和类别构成变化如何影响区域比较和调查效能，ChatGPT 协助了研究工作流程。"
+      },
+      "details": {
+        "en": "The study applies Recorded Analysis principles to separate the effects of wetland sampling weights from changes in class composition in regional comparisons. ChatGPT assisted with review, analysis, calculations, code, and editing.",
+        "zh": "该研究应用记录分析原则，在区域比较中区分湿地抽样权重与类别构成变化的影响。ChatGPT 协助完成了审阅、分析、计算、代码编写和编辑。"
+      },
+      "limitations": {
+        "en": "The study is limited by assuming independence for the West’s two parts and some class areas and rates, ignoring revisit correlation when estimating change, relying on normal-error approximations and a rough adjustment for the few effective woody-Plains sites, and using vegetation score as only one indicator that cannot explain why a region is in poor condition.",
+        "zh": "该研究的局限在于假定西部两个部分以及某些类别的面积和比率相互独立，在估计变化时忽略重复访问的相关性，依赖正态误差近似并仅对平原区木本湿地有效样本较少作粗略调整，而且植被评分只是众多指标之一，无法解释某地区为何处于不良状态。"
+      },
+      "domains": [
+        "water_quality_ecology"
+      ],
+      "methods": [],
+      "updated_at": "2027-01-01T07:30:10+00:00"
+    },
+    {
+      "id": "SRC_DOI_10-31223-x5483j_0655708d9bb9",
+      "title": "An Agentic Directed Graph Framework for Reproducible Scientific Workflows: Architecture, Formalization, and Evaluation in Computational Hydrology",
+      "type": "preprint",
+      "included_on": "2027-01-01",
+      "date": "2026-12-31",
+      "authors": [
+        "Vinay Pursnani",
+        "Yusuf Sermet",
+        "Ibrahim Demir"
+      ],
+      "authors_total": 3,
+      "venue": null,
+      "url": "https://eartharxiv.org/repository/object/17116/",
+      "doi": "10.31223/x5483j",
+      "summary": {
+        "en": "A human-in-the-loop agentic directed-graph framework for reproducible computational hydrology workflows, evaluated across five hydrological case studies.",
+        "zh": "一种用于可复现计算水文学工作流的人在回路智能体有向图框架，并在五个水文案例研究中进行了评估。"
+      },
+      "details": {
+        "en": "The preprint presents HydroScholar AI, which manages multi-step hydrology workflows through conditional graph routing, schema inspection, hardware-conditioned prompts, LLM calls, tool invocations, and human review gates. It evaluates precipitation-streamflow analysis, streamflow prediction, reservoir monitoring, rainfall-runoff modeling, and reanalysis downscaling.",
+        "zh": "该预印本介绍了 HydroScholar AI，该系统通过条件图路由、模式检查、硬件条件化提示、LLM 调用、工具调用和人工审查关卡来管理多步骤水文学工作流。它评估了降水—径流分析、径流预测、水库监测、降雨—径流建模和再分析降尺度。"
+      },
+      "limitations": {
+        "en": "The study is limited by its author-designed, non-preregistered, local five-case evaluation, including incomplete CS-V execution and no independent replication or benchmark comparison; transfer beyond hydrology, robust end-to-end computational reproducibility, semantic verification of generated prose (three of four available drafts contained discrepancies), and contained multi-user deployment remain unestablished, while cross-node correction propagation and guaranteed plan-level human review are not supported.",
+        "zh": "该研究的局限性在于其由作者设计、未预注册且基于本地五个案例的评估（包括 CS-V 执行未完成，且缺乏独立复现和基准比较）；其在水文学之外的迁移性、稳健的端到端计算可重复性、生成文本的语义验证（四份可用草稿中有三份存在差异）以及受控的多用户部署尚未得到确立，同时也不支持跨节点修正传播和有保障的计划级人工审查。"
+      },
+      "domains": [
+        "catchment_hydrology",
+        "water_resources_reservoirs"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "prompting"
+      ],
+      "updated_at": "2027-01-01T07:30:10+00:00"
+    },
     {
       "id": "SRC_DOI_10-1016-j-jwpe-2026-111463_2cea4723fdf0",
       "title": "LLM-WaterPENet: A framework for multimodal aquatic environment prediction and large language model-assisted dynamic water quality assessment",
@@ -134,7 +202,7 @@
         "Amitay Sicherman",
         "Justin Ginnetti"
       ],
-      "authors_total": 13,
+      "authors_total": 14,
       "venue": "Zenodo (CERN European Organization for Nuclear Research)",
       "url": "https://doi.org/10.5281/zenodo.25596473",
       "doi": "10.5281/zenodo.25596473",
@@ -157,7 +225,7 @@
         "agents_tool_use",
         "multimodal"
       ],
-      "updated_at": "2026-12-29T07:30:27+00:00"
+      "updated_at": "2027-01-01T07:30:10+00:00"
     },
     {
       "id": "SRC_DOI_10-22541-essoar-15015059-v1_8ea5575ab350",
