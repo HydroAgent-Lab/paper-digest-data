@@ -1,8 +1,43 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T07:30:10+00:00",
-  "count": 282,
+  "generated_at": "2027-01-02T07:30:26+00:00",
+  "count": 283,
   "papers": [
+    {
+      "id": "SRC_DOI_10-21203-rs-3-rs-12245903-v1_d4a32a4ed161",
+      "title": "Towards fourth-generation water-system modelling software for AI agents",
+      "type": "preprint",
+      "included_on": "2027-01-02",
+      "date": "2027-01-01",
+      "authors": [
+        "Tao Wang"
+      ],
+      "authors_total": 1,
+      "venue": null,
+      "url": "https://doi.org/10.21203/rs.3.rs-12245903/v1",
+      "doi": "10.21203/rs.3.rs-12245903/v1",
+      "summary": {
+        "en": "Introduces State-over-Action, an executable state-check approach for AI-agent-operated water-system modelling software, evaluated across 616 trials and 22 hydro-related tasks.",
+        "zh": "介绍了 State-over-Action，这是一种面向 AI 代理操作的水系统建模软件的可执行状态检查方法，并在 616 次试验和 22 项水文相关任务中进行了评估。"
+      },
+      "details": {
+        "en": "The preprint compares four modelling interfaces and evaluates execution and joint validity under public and withheld stress tests for groundwater, water-distribution, and urban-drainage tasks.",
+        "zh": "该预印本比较了四种建模接口，并针对地下水、供水系统和城市排水任务，在公开和保留的压力测试下评估了执行情况和联合有效性。"
+      },
+      "limitations": {
+        "en": null,
+        "zh": null
+      },
+      "domains": [
+        "groundwater",
+        "urban_water"
+      ],
+      "methods": [
+        "agents_tool_use",
+        "benchmarks"
+      ],
+      "updated_at": "2027-01-02T07:30:26+00:00"
+    },
     {
       "id": "SRC_DOI_10-5281-zenodo-25837156_55a298ad4599",
       "title": "Wetland comparisons: records, composition and survey power",
